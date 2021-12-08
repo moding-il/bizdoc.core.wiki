@@ -1,1 +1,1 @@
-Release notes [here](https://github.com/moding-il/bizdoc.core/release.md)
+Release notes [here](https://github.com/moding-il/bizdoc.core/blob/master/release.md)
