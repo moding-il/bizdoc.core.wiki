@@ -1,0 +1,1 @@
+Release notes [here](https://github.com/moding-il/bizdoc.core/release.md)
