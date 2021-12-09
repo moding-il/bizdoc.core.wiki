@@ -1,3 +1,5 @@
+## CubeService
+
 ```ts
 import { CubeService } from '@bizdoc\core';
 @Component()
