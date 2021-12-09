@@ -46,9 +46,8 @@ Properties
 | Columns | Override default folder columns
 | Filters | Add analytics axes to filters options
 
-:::(Info) (Resource type)
-Setting ResourceType localize the Title property from a resource class.
-:::
+> Setting ResourceType localize the Title property from a resource class.
+
 Columns
 
 Column name can be one of 'number', 'subject', 'value', 'owner', 'sender', 'received', 'receivedAgo', 'replied', 'state', 'issued' or 'issuedAgo'.
