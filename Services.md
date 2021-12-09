@@ -12,7 +12,7 @@ export class MyComponent {
   }
 }
 ```
-## `series()`
+### `series()`
 
 Arguments
 
@@ -34,11 +34,9 @@ Options
 Returns
 List of series. Each serie has list of points. If indices were provided in options, the `index` property of the series is set to the name of the index.
 
-:::(Info)
-xAxis and series accepts an axis name or array of axes names. If an array is provided, BizDoc cains results.
-:::
+> xAxis and series accepts an axis name or array of axes names. If an array is provided, BizDoc cains results.
 
-## `table()`
+### `table()`
 
 Retrieves cube data as a table.
 
