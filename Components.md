@@ -160,15 +160,15 @@ Properties
 
 Events
 
-#### `explore()`
+`explore()`
 
 Returns `AxisClickEvent`
 
 See [Explore](/v1/docs/explore)
 
-#### `loading()`
+`loading()`
 
-Returns a boolean value
+Returns a boolean value.
 
 ```html
 <bizdoc-cube-pivot
@@ -248,8 +248,8 @@ Properties
 | series | Rows axis name
 | filters | Axes map
 | sum | Summary or array of summary settings
-| indices | {{variable.indices}}
-| scope | {{variable.scope}}
+| indices |
+| scope | 
 
 Sum
 ```ts
@@ -327,7 +327,7 @@ See [Explore](/v1/docs/explore)
 
 ## Spreadsheet
 
-## Records
+### Records
 
 ```html
 <bizdoc-cube-spreadsheet
@@ -345,7 +345,7 @@ export class AppComponent {
     explore(evt: AxisClickEvent) { }
 }
 ```
-## Cross-Axes
+### Cross-Axes
 
 ```html
 <bizdoc-cube-spreadsheet
