@@ -7,8 +7,9 @@ import dayjs from 'dayjs';
 
 dayjs().isBefore(date1);
 ```
+
 > Use DayJs extensions to add functions.
-> 
+
 #### TimeAgo Pipe
 
 ```html
@@ -26,7 +27,9 @@ dayjs().isBefore(date1);
 #### Difference Pipe
 
 Returns dates diff.
+
 ```html
 {{ date1 | amDifference : date2 : 'd' }}
 ```
+
 Returns days between dat1 and date2.
