@@ -1,4 +1,4 @@
-Show active axis totals, previous and following.
+Show active axis totals, previous and future.
 
 ```html
 <bizdoc-cube-sum

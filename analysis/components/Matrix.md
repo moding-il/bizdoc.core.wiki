@@ -25,6 +25,8 @@ Properties
 
 ### SumSettings
 
+Set one or more calculated columns / rows.
+
 ```ts
 @Component()
 export class AppComponent {

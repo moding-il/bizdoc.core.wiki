@@ -126,6 +126,10 @@ public class MyClass {
 }
 ```
 
+## Components
+
+[components](./Analysis-Components)
+
 ## Authorize
 
 ## Patterns
