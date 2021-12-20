@@ -125,3 +125,5 @@ public class MyClass {
 ```
 
 ## Authorize
+
+## Patterns

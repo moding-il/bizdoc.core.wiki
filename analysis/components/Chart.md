@@ -46,15 +46,16 @@ See [Explore](/v1/docs/explore)
     (explore)='explore($event)'>
 </bizdoc-cube-accum>
 ```
+
 Properties
 
-| Name | Usage 
+| Name | Usage |
 | -- | --
 | chartType | One of 'Pie', 'Doughnut', 'HalfDoughnut' or 'Funnel'. Default to 'Pie'
-| scope | {{variable.scope}}
+| scope | Positions, Patterns or none
 
 Events
 
 `explore()`
 
-See [Explore](/v1/docs/explore)
+See [Explore](./Explore)

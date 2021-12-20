@@ -21,7 +21,7 @@ Properties
 | filters | Axes map
 | sum | Summary or array of summary settings
 | indices |
-| scope | 
+| scope | Positions, Patterns or none
 
 ```ts
 @Component()

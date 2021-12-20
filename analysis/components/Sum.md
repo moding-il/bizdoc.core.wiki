@@ -37,4 +37,4 @@ Properties
 | indices | Index or array of indices
 | scope | Positions, Patterns or none
 
-> Period policy 'Strict', 'Fish'.
+> Period policy 'Strict' or 'Fish'.
