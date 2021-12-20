@@ -50,6 +50,8 @@ export class MyService {
 }
 ```
 
+### Axis struct
+
 ## Mapping
 
 ### Model Spreading
@@ -122,3 +124,4 @@ public class MyClass {
 }
 ```
 
+## Authorize
