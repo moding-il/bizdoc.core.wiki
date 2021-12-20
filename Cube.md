@@ -52,6 +52,8 @@ export class MyService {
 
 ### Axis struct
 
+Handles.
+
 ## Mapping
 
 ### Model Spreading
@@ -67,9 +69,9 @@ public class PurchaseModel {
         public string DepartmentId { get; set; }
         public Date RequestDate { get; set; }
         public Date DueDate { get; set; }
-        IEnumberable<LineExpense> Expenses { get ;set; }
+        IEnumberable<Expense> Expenses { get ;set; }
 
-        [CubeMapping(nameof(PurchaseModel.SiteId), nameof(DepartmentId, nameof(Quarter))]
+        [CubeMapping(nameof(PurchaseModel.SiteId), nameof(DepartmentId), nameof(Quarter)]
         public class Expense {
             [JsonIgnore]
             public byte Quarter => ExpenseDate.Quarter();
@@ -86,7 +88,7 @@ public class PurchaseBackend : FormBase<PurchaseModel> {
             var expenses = new List<PurchaseModel.Line.Expense>();
             var date = line.RequestDate;
             do {
-                expenses.Add(new PurchaseModel.Line.Expense {Date = date});
+                expenses.Add(new PurchaseModel.Line.Expense { ExpenseDate = date });
                 date.addMonth(1);
             } while(date < line.DueDate);
             line.expenses = expenses;

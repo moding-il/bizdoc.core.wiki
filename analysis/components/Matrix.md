@@ -23,6 +23,8 @@ Properties
 | indices |
 | scope | Positions, Patterns or none
 
+### SumSettings
+
 ```ts
 @Component()
 export class AppComponent {

@@ -76,3 +76,6 @@ Inject.
   {{ userId | userName | async }}
 </div>
 ```
+#### Date & time
+
+BizDoc [pipes](./Date-&-Time)
