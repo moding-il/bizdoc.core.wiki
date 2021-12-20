@@ -1,6 +1,6 @@
 Welcome to the BizDoc wiki!
 
-BizDoc framework. 
+BizDoc framework.
 
 C# / Angular skills.
 
@@ -11,15 +11,27 @@ Positions
 ## Data Analysis
 
 Scope.
-Presentation.
+
+Presentation [views](./Cube/#Views).
+
+[Cube](./Cube).
+
+## Web app
+
+Angular.
+[Document views](./Document-Views)
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), OAuth0, G-Suite, Monday.com or credentials.
+[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), OAuth0, [G-Suite](https://www.nuget.org/packages/BizDoc.Core.G-Suite), Monday.com or credentials.
 
 ## Social Hosting
 
-Monday, Teams and Slack.
+[Monday](https://www.npmjs.com/package/@bizdoc/monday), [Teams](https://www.npmjs.com/package/@bizdoc/teams) and [Slack](https://www.nuget.org/packages/BizDoc.Core.Slack).
+
+## Configuration
+
+[Configuration](./Configuration)
 
 ## Mobile App
 

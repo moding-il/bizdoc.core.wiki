@@ -37,6 +37,7 @@ export class AppComponent {
     explore(evt: AxisClickEvent) { }
 }
 ```
+
 Properties
 
 | Name | Usage
@@ -53,4 +54,4 @@ Events
 
 `explore()`
 
-See [Explore](/v1/docs/explore)
+See [Explore](./Explore)
