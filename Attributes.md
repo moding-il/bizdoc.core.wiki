@@ -1,11 +1,13 @@
+Model attributes.
+
 | Name | Usage | Namespace
 | -- | -- | --
-| Subject | | BizDoc.ComponentModel.Annotations
-| Summary | | BizDoc.ComponentModel.Annotations
-| Value | Display value | BizDoc.ComponentModel.Annotations
-| Currency | Display currency | BizDoc.ComponentModel.Annotations
-| Percentage | | BizDoc.ComponentModel.Annotations
-| ExchangeRate | Update rate from ExchangeRates database table
+| Subject | Document subject | BizDoc.ComponentModel.Annotations
+| Summary | Extended document details | BizDoc.ComponentModel.Annotations
+| Value | Document value | BizDoc.ComponentModel.Annotations
+| Currency | Document value currency, cube mapping actual currency | BizDoc.ComponentModel.Annotations
+| Percentage | Cube mapping value spreading | BizDoc.ComponentModel.Annotations
+| ExchangeRate | Currency exchange rate from ExchangeRates table
 | Key | | System.ComponentModel.DataAnnotations
 | Required | | System.ComponentModel.DataAnnotations
 | Display | | System.ComponentModel.DataAnnotations
@@ -29,9 +31,17 @@
 | XmlAttribute | | System.Xml.Serialization
 | XmlArray | | System.Xml.Serialization
 | XmlArrayItem | | System.Xml.Serialization
-| ListType | Ma property to _type_ | BizDoc.ComponentModel.Annotations
+| ListType | Map property to _type_, bind to _positions_ | BizDoc.ComponentModel.Annotations
 | ValueResolver | Resolve value from code | BizDoc.ComponentModel.Annotations
 | Template | Match Angular @BizDoc selector | BizDoc.ComponentModel.Annotations
 | CubeMapping | Map _cube axes_ | BizDoc.ComponentModel.Annotations
 | ScheduleMapping | Map a date to schedule | BizDoc.ComponentModel.Annotations
 | LocationMapping | * Experimental, Geo location | BizDoc.ComponentModel.Annotations
+
+```c#
+public class MyModel {
+  [Summary]
+  public string Purpose { get; set; }
+  ...
+}
+```
