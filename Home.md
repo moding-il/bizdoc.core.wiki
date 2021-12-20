@@ -15,7 +15,7 @@ Presentation.
 
 ## Authentication & Authorization
 
-Okta, Azure Active Directory (AAD), OAuth0, G-Suite, Monday.com or credentials.
+[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), OAuth0, G-Suite, Monday.com or credentials.
 
 ## Social Hosting
 
