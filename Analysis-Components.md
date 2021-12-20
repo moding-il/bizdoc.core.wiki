@@ -1,27 +1,27 @@
 ## Sum
 
-[API](/analysis/components/Sum)
+[API](./analysis/components/Sum)
 
 ## Parallel
 
-[API](/analysis/components/Parallel)
+[API](./analysis/components/Parallel)
 
 ## Grid
 
-[API](/analysis/components/Grid)
+[API](./analysis/components/Grid)
 
 ## Pivot
 
-[API](/analysis/components/Pivot)
+[API](./analysis/components/Pivot)
 
 ## Chart
 
-[API](/analysis/components/Chart)
+[API](./analysis/components/Chart)
 
 ## Matrix
 
-[API](/analysis/components/Matrix)
+[API](./analysis/components/Matrix)
 
 ## Spreadsheet
 
-[API](/analysis/components/Spreadsheet)
+[API](./analysis/components/Spreadsheet)
