@@ -69,10 +69,21 @@ export class AppComponent {
 }
 ```
 
+Methods
+
+`refresh()`
+
+
+`export()`
+
+Downloads Excel file.
+
 Events
 
 `explore()`
 
-Accepts `AxisClickEvent`
+Returns `AxisClickEvent`
 
-`loading()`
+`loadingChange()`
+
+Returns boolean value when loading starts or ends.
