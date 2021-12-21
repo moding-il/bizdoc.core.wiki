@@ -20,8 +20,10 @@ Properties
 | series | Rows axis name
 | filters | Axes map
 | sum | Summary or array of summary settings
-| indices |
+| indices | Index/s name
 | scope | Positions, Patterns or none
+| seriesTotalLabel | Rows total label
+| xAxisTotalLabel | Columns total label
 
 ### Sum settings
 
