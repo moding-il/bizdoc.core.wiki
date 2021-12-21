@@ -23,7 +23,7 @@ Properties
 | indices |
 | scope | Positions, Patterns or none
 
-### SumSettings
+### Sum settings
 
 Set one or more calculated columns / rows.
 

@@ -6,6 +6,47 @@
 }
 ```
 
+## Configuration
+
+```json
+"Cubes": [
+  {
+    "Axes": [
+      {
+        "DataType": "years",
+        "Name": "year",
+        "Title": "Year"
+      },
+      {
+        "DataType": "quarters",
+        "Name": "quarter",
+        "Title": "Quarter"
+      }
+    ],
+    "Views": [
+      {
+        "XAxis": [
+          "year",
+          "month"
+        ],
+        "Series": "balance",
+        "Indices": "budget",
+        "ChartType": "StackingColumn",
+        "Name": "balance",
+        "Title": "Balance"
+      }
+    ],
+    "Indices": [
+      {
+        "Name": "budget",
+        "Title": "Budget"
+      }
+    ],
+    "Name": "myCube",
+    "Title": "My cube"
+  }]
+```
+
 ## Views
 
 bizdoc.json
@@ -55,6 +96,32 @@ export class MyService {
 Handles.
 
 ## Mapping
+
+```csharp
+[CubeMapping(nameof(Year), nameof(Quarter), nameof(Month), nameof(Balance))]
+public class Line {
+  public DateTime Date { get; set; }
+  [JsonIgnore, ListType(typeof(Years))]
+  public short Year => (short)Date.Year;
+  [JsonIgnore, ListType(typeof(Months))]
+  public byte Month => (byte)Date.CubeMonth(); // extension method
+  [JsonIgnore, ListType(typeof(Quarters))]
+  public byte? Quarter => Date.Quarter(); // extension method
+
+  [ListType(typeof(Balances)), ValueResolver(typeof(StateAxisResolver<Balance?>))]
+  public Balance? Balance { get; set; }
+  [Value, JsonIgnore]
+  public decimal Total => Amount * Qty;
+  public decimal Amount { get; set; }
+  public decimal Qty { get; set; }
+}
+```
+
+The `Value` attribute directs BizDoc which property holds the cube value. You can also set the `Currency`, `ExchangeRate` and `Percentage` attributes.
+
+The `StateAxisResolver` above finds the Balance in the configuration file that matches the document _state_. Set the *Axis* attribute of state *Options*:
+
+> `CubeMapping` axes should match the ordinal of the _Axes_ declared in configuration file.
 
 ### Model Spreading
 
@@ -133,3 +200,38 @@ public class MyClass {
 ## Authorize
 
 ## Patterns
+
+A cube may declare _patterns_. Each _pattern_ represents a set of axes values which can be assigned permissions to one or more _user roles_ and _rules_.
+
+Use patterns to restrict access to cube data.
+For example, to restrict view to years 20` for companies 201 and 202 and regions 11 through 99 to system role, add the following configuration:
+
+```json
+    "Patterns": [
+      {
+        "Axes": {
+          "year": "20*",
+          "company": [201, 202],
+          "region": "11-99"
+        },
+        "Roles": [
+          "System"
+        ],
+        "Name": "y2",
+        "Title": "20`"
+      }
+    ]
+```
+
+Mask value accepts a dot (.) for a single character, asterisk (*) for more than one character and hashtag (#) for replacing an individual character with a character at the same position in a previously selected combination.
+Hashtags patterns enable drilling up from a base combination.
+
+In addition to roles, a pattern can be set a programmatic _rule_ expression. See [Rules](#rules) section on how to add an expression.
+
+The built-in CubePatternUsage report uses patterns to selectively show data relevant to the user.
+
+You can test if the user has privileges to a certain set of axes using the Authorize() method of the `CubeService` service.
+
+By default, the cube CanView() method uses patterns to restrict access to cube data.
+
+Patterns can be modified using the designated administration utility or by manually editing the configuration file.

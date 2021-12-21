@@ -1,37 +1,46 @@
-## Analysis
+A _widget_s_ has a server object that inherits from WidgetBase.
 
-```json
+```csharp
+[Template("app-my-widget")]
+public class MyWidget : WidgetBase<MyWidget.DataModel>
 {
-  "Template": "bizdoc-cube-analysis",
-  "Type": "BizDoc.Configuration.Widgets.CubeAnalysis",
-  "Name": "cube-analysis",
-  "Title": "CubeAnual",
-  "ResourceType": "BizDoc.Core.Resources.Strings",
-  "Options": {
-    "XAxis": [
-      "year"
-    ],
-    "Series": [
-      "quarter"
-    ],
-    "ChartType": "StackingColumn",
-    "IndexChartType": "Column",
-    "Indices": [
-      "budget"
-    ]
-  }
-},
+    public override Task<DataModel> GetAsync(Void args)
+    {
+        ...
+    }
+    public struct DataModel
+    {
+        ...
+    }
+}
 ```
 
-Options
+And an Angular component implementing WidgetComponent\<T\>.
 
-| Name | Usage
-| -- | --
-| xAxis | Required. Primary axes name/s
-| series | Axes name/s
-| indices | 
-| chartType | One of 'Line', 'Column', 'Area', 'Bar', 'StackingColumn', 'StackingArea', 'StackingBar', 'StepLine', 'StepArea', 'SplineArea', 'Scatter', 'Spline', 'StackingColumn100', 'StackingBar100', 'StackingArea100', 'Bubble', 'Pareto', 'Polar', 'Radar', 'Pie', 'Pyramid', 'Doughnut' or 'Funnel'. Default to 'Column'
-| indicesChartType | Chart type for indices. Default to 'Line'
-| filters | Axes map
-| exclude | Axes name/s to exclude from filter popup
-| scope | 
+```typescript
+import { WidgetComponent, BizDoc } from '@bizdoc/core';
+
+@Component({
+  selector: 'app-my-widget',
+  templateUrl: './my-widget.widget.html',
+})
+@BizDoc({
+  selector: 'app-my-widget'
+})
+export class MyWidget implements WidgetComponent<DataModel[]> {
+  onBind(data: DataModel[]) {
+    ...
+  }
+}
+interface DataModel {
+    ...
+}
+```
+
+> Angular widget component must have a @BizDoc decoration with matching to the backing object Template attribute.
+
+The onBind() function receives the data returned by the server-side GetAsync() method.
+
+> Widgets accepts configuration _Options_ to control their behavior.
+
+Core widgets server-side objects can be overridden.
