@@ -41,3 +41,7 @@ Attachments Policy
 
 ```xml
 ```
+
+## Redirect
+
+Set `OnDeliverMessage()` on SmtpSettings.
