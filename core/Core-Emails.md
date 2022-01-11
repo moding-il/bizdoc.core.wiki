@@ -25,7 +25,7 @@ choose 'Copy Always' in its file properties.
 
 Some limitations may apply to data models to allow them to be serialized as XML. Annotate your model with XmlIgnore, XmlAttribute, XmlArray and XmlArrayItem to control the XML structure.
 
-[xsd](../master/message.xsd)
+[xsd](../../master/message.xsd)
 
 You can pass data to XML Extra node by overriding the `GetExtraDataAsync()` method of your form server-side object.
 
