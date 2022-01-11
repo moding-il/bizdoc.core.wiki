@@ -8,6 +8,8 @@ C# / Angular or Flutter skills.
 
 Positions
 
+[email](./core/Emails)
+
 ## Data Analysis
 
 Scope.
@@ -23,7 +25,10 @@ Angular.
 [Reports](./Reports) or
 [Utilities](./Utilities).
 [Document views](./Document-Views)
-[Router](./Router)
+[Cube](./webapp/CubeService)
+
+[Angular](./webapp/Angular)
+[Packages](./webapp/Packages)
 
 ## Authentication & Authorization
 
@@ -36,6 +41,8 @@ Angular.
 ## Configuration
 
 [Configuration](./Configuration)
+
+[Extensions](./core/Extensions)
 
 ## Mobile App
 

@@ -13,3 +13,7 @@ Methods
 | IDictionary\<string, decimal> IndexAsync(cube, name, xAxis, params Axis[]) | 
 | decimal GetExchangeRate(currencyCode) | 
 | decimal GetExchangeRate(currencyCode, date) |
+| FormatAxes(columns, Axis[], StringBuilder, sqlArgs) | Static
+| FormatAxes(columns, StringBuilder, sqlArgs, Axis[][]) | Static
+
+## Format Axes

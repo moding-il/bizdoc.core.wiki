@@ -238,3 +238,20 @@ You can test if the user has privileges to a certain set of axes using the Autho
 By default, the cube CanView() method uses patterns to restrict access to cube data.
 
 Patterns can be modified using the designated administration utility or by manually editing the configuration file.
+
+## Axis structure
+
+
+Methods
+
+| Name | Usage
+| -- | --
+| Contains(Axis) |
+| Join(Axis) |
+| Combine(params Axis[])
+| FromValue(value) | Static
+| FromRange(start, end) | Static
+| FromArray(params value[]) | Static
+| Negate()
+| Unwrap(params chars[])
+| Equals(Axis)

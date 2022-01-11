@@ -37,9 +37,9 @@ Inject.
 | Name | Usage
 | --- | ---
 | SessionService | Logged user info and available configuration
-| PanesRouter | Navigate, open tab using OpenPolicy.Tab
+| [PanesRouter](./PanesRouter) | Navigate, open tab using OpenPolicy.Tab
 | Popup | Open a popup. Inject POPUP_DATA.
-| CubeService | Querying backend server cube.
+| [CubeService](./CubeService) | Querying backend server cube.
 | DataSourceService | Retrieve managed _Type_ values
 | AccountService |  Get users info
 | MailboxService | Mail related operations
@@ -49,7 +49,7 @@ Inject.
 | ChatInfo | Start chat conversation.
 | MapInfo | Service for showing a location in a map. Requires googleMaps settings.
 | GuideService | Start a guide.
-| TranslationService | Add and query internationalization resources, used in conjunction with the _translate_ pipe
+| TranslationService | Add and query internationalization resources, used with the _translate_ pipe
 
 | Name | Usage
 | --- | ---
@@ -76,6 +76,7 @@ Inject.
   {{ userId | userName | async }}
 </div>
 ```
+
 #### Date & time
 
 BizDoc [pipes](./Date-&-Time)

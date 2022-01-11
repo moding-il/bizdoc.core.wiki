@@ -21,7 +21,7 @@ In addition to the managed objects above, BizDoc facilitates server side objects
 * [Guides](./Configuration/Guides) - Step-by-step user guides.
 * Currencies - Exchange rate.
 
-Managed objects accepts .Net Core services using Dependency Injection (DI). BizDoc provides its own services to access its functionalities, as listed in the [services](./Core/Services).
+Managed objects accepts .Net Core services using Dependency Injection (DI). BizDoc provides its own services to access its functionalities, as listed in the [services](../Core/Services).
 
 BizDoc built-in objects can be found under the following namespaces:
 
@@ -39,3 +39,6 @@ When the configuration changes, a copy of the previous configuration is kept in 
 
 ## Splitting across multiple files
 
+## Access from code
+
+IOptions\<SystemOptions>

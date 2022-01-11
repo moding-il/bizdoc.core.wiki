@@ -1,5 +1,0 @@
-Methods
-
-| Name | Usage
-| -- | --
-| Contains |

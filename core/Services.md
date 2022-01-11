@@ -15,6 +15,6 @@
 | IOptions\<SystemOptions\> | Access configuration | BizDoc.Core.Configuration.Models
 | NotificationManager | Send notification to a user | BizDoc.Core.Messaging
 | ScheduledTasks | Enqueue delayed execution | BizDoc.Core.Tasks
-| CallbackService | Push message to client form.
+| [CallbackService](./CallbackService) | Push message to client form.
 
 > Note `IDocumentContext`, `IWorkflowInstance` and `IWorkflowContext` are only available inside BizDoc context in managed objects.
