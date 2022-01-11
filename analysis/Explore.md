@@ -25,7 +25,7 @@ Then, implement the CubeBase.IBrowsable&lt;T&gt; QueryAsync() on the _cube_ obje
 
 ```csharp
 public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
-  public override async Task<IEnumerable<PO>> QueryAsync(params Axis[] axes) {
+  public override async Task<IEnumerable<PO>> QueryAsync(params Axis[][] axes) {
     ...
   }
 }
