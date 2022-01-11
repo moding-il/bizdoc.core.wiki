@@ -24,6 +24,8 @@ Properties
 | indexAt | 'series' or 'xAxis'. Default to 'series'
 | placeAt | 'leading' or 'trailing'. Default to leading
 | scope | Positions, Patterns or none
+| seriesTotalLabel | Rows total label
+| xAxisTotalLabel | Columns total label
 
 ### Sum settings
 
@@ -70,10 +72,21 @@ export class AppComponent {
 }
 ```
 
+Methods
+
+`refresh()`
+
+
+`export()`
+
+Downloads Excel file.
+
 Events
 
 `explore()`
 
 Accepts `AxisClickEvent` with AxesMap and index name.
 
-`loading()`
+`loadingChange()`
+
+Returns boolean value when loading starts or ends.
