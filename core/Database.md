@@ -25,13 +25,13 @@ public class MyClass {
 | Attachments | Document attachments (Using BizDocService.UseDatabaseFileStore)
 | Comments | Comments of documents
 | Entries | Cube Axes mapping for a document
-| Log | Document log. May be one of ActionTaken, Submit, Escalate, ModelChange, Downloaded, CheckeOut, CheckIn, or StateChange. Log models can be found in BizDoc.Core.Data.Models.Log namespace.
+| Log | Document log. May be one of ActionTaken, Submit, Escalate, ModelChange, Downloaded, CheckOut, CheckIn, or StateChange. Log models can be found in BizDoc.Core.Data.Models.Log namespace.
 | Cube | Reflects document data from Entries table and data from 3rd party app
 | Indices | Indices for cube
 | Segments | Account segments code names (default implementation)
 | Combinations | Account segments combinations (default implementation)
 | Chats | Conversations (when applicable)
-| Notifications | One of Text, StateChaged, ...
+| Notifications | One of Text, StateChanged, ...
 | Devices | (Internal, registry of user devices)
 | Sequences | (Internal, unique form sequence)
 

@@ -15,7 +15,7 @@
 
 Properties
 
-| Name | Usage 
+| Name | Usage
 | -- | --
 | xAxis | Required. Primary axes name/s
 | series | Group axes name/s
@@ -24,6 +24,7 @@ Properties
 | indices | Index or array of indices
 | scope | Positions, Patterns or none
 | width, height | Dimensions
+| palettes | Array of colors
 
 > `xAxis` and `series` accepts an axis name or array of axes names. If multiple axes are provided, BizDoc group data by the combined value.
 

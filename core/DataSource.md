@@ -1,5 +1,3 @@
-### C#
-
 Inject `BizDoc.Core.Data.DataSourceService`.
 
 ```c#

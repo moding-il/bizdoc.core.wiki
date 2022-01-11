@@ -1,5 +1,8 @@
 ## Scope
 
+* Patterns
+* Positions
+
 ```json
 {
     "Mode": "Patterns"

@@ -46,7 +46,7 @@ public string AccountId {get; set }
 
 ## Configure
 
-## Built-in types
+### Built-in types
 
 #### Months
 

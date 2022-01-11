@@ -2,7 +2,7 @@ Welcome to the BizDoc wiki!
 
 BizDoc framework.
 
-C# / Angular skills.
+C# / Angular or Flutter skills.
 
 ## Workflow
 
@@ -19,10 +19,12 @@ Presentation [views](./Cube/#Views).
 ## Web app
 
 Angular.
-[Forms](./Forms)
-[Reports](./Reports)
-[Types](./Types)
+[Forms](./Forms),
+[Reports](./Reports) or
+[Utilities](./Utilities).
 [Document views](./Document-Views)
+[Types](./Types) or
+[Rules](./Rules).
 [Guides](./Guides)
 [Router](./Router)
 
@@ -40,11 +42,11 @@ Angular.
 
 ## Mobile App
 
-Flutter, Xamarin or Kotlin for Android.
+[Flutter](https://pub.dev/packages/bizdoc), [Xamarin](https://www.nuget.org/packages/BizDoc.Core.Xamarin/) or Kotlin.
 
 ## References
 
-BizDoc rely on [Hanfire](https://docs.hangfire.io/) for background execution. You can add your long-running or periodic jobs using this library. Administrative control available in /hangfire url on your web app server.
+BizDoc rely on [Hangfire](https://docs.hangfire.io/) for background execution. You can add your long-running or periodic jobs using this library. Administrative control available in /hangfire url on your web app server.
 
 BizDoc uses [Syncfusion](https://www.syncfusion.com/angular-ui-components) for charting. If you wish to add charts to your custom components, we recommend using this library. Licensing required.
 

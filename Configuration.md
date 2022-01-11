@@ -1,4 +1,4 @@
-BizDoc configures both managed and none-managed server-side objects in bizdoc.json file.
+BizDoc configures both *managed* and *unmanaged* server-side objects in bizdoc.json file.
 
 BizDoc manages to following objects:
 
@@ -36,3 +36,6 @@ BizDoc built-in objects can be found under the following namespaces:
 The configuration file is updated upon initial run by BizDoc, registering all managed objects found in any of project assemblies or referenced assemblies, by administrative utilities, or edited from test editor.
 
 When the configuration changes, a copy of the previous configuration is kept in the /backups directory.
+
+## Splitting across multiple files
+

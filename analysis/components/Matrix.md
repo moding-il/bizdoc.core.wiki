@@ -20,7 +20,9 @@ Properties
 | series | Rows axis name
 | filters | Axes map
 | sum | Summary or array of summary settings
-| indices |
+| indices | Index or array of index names
+| indexAt | 'series' or 'xAxis'. Default to 'series'
+| placeAt | 'leading' or 'trailing'. Default to leading
 | scope | Positions, Patterns or none
 
 ### Sum settings
@@ -42,8 +44,9 @@ export class AppComponent {
 | -- | --
 | value | Axis value to sum
 | axis | Required. 'xAxis' or 'series'
-| calculate | 'month', 'quarter', 'year' or a function
+| calculate | 'month', 'quarter', 'year', 'accumulate' or a function
 | accumulate | Set to false to disable totals
+| explorable | Default true.
 | format | One of 'currency', 'number' or 'percent'
 | precision | Angular digits info expression
 | title | Required. Title
@@ -71,6 +74,6 @@ Events
 
 `explore()`
 
-Accepts `AxisClickEvent`
+Accepts `AxisClickEvent` with AxesMap and index name.
 
 `loading()`
