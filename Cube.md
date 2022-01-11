@@ -1,7 +1,10 @@
-## Scope
+## Scopes
 
-* Patterns
-* Positions
+_Positions_, _Patterns_.
+
+### Positions
+
+### Patterns
 
 ```json
 {
@@ -85,19 +88,6 @@ Properties
 
 > Chart type can be set for Pivot or Chart.
 
-## Axis
-
-```ts
-@Injectable()
-export class MyService {
-    constructor(private _cube: CubeService) {}
-}
-```
-
-### Axis struct
-
-Handles.
-
 ## Mapping
 
 ```csharp
@@ -167,41 +157,6 @@ public class PurchaseBackend : FormBase<PurchaseModel> {
 }
 ```
 
-## Scopes
-
-_Positions_, _Patterns_.
-
-### Positions
-
-### Patterns
-
-### API
-
-Angular:
-
-```ts
-@Injectable()
-export class MyService {
-    constructor(private _cube: CubeService) {}
-}
-```
-
-```c#
-public class MyClass {
-    private readonly CubeService _cubeService;
-    public MyClass(CubeService cubeService) {
-        _cubeService = cubeService;
-    }
-    public Task<IDictionary> GetDepartments () => _cubeService.GetValuesAsync()
-}
-```
-
-## Components
-
-[components](./Analysis-Components)
-
-## Authorize
-
 ## Patterns
 
 A cube may declare _patterns_. Each _pattern_ represents a set of axes values which can be assigned permissions to one or more _user roles_ and _rules_.
@@ -229,7 +184,7 @@ For example, to restrict view to years 20` for companies 201 and 202 and regions
 Mask value accepts a dot (.) for a single character, asterisk (*) for more than one character and hashtag (#) for replacing an individual character with a character at the same position in a previously selected combination.
 Hashtags patterns enable drilling up from a base combination.
 
-In addition to roles, a pattern can be set a programmatic _rule_ expression. See [Rules](#rules) section on how to add an expression.
+In addition to roles, a pattern can be set a programmatic _rule_ expression. See [Rules](./Configuration-Rules) section on how to add an expression.
 
 The built-in CubePatternUsage report uses patterns to selectively show data relevant to the user.
 
@@ -239,8 +194,36 @@ By default, the cube CanView() method uses patterns to restrict access to cube d
 
 Patterns can be modified using the designated administration utility or by manually editing the configuration file.
 
-## Axis structure
+## API
 
+Angular:
+
+```ts
+@Injectable()
+export class MyService {
+    constructor(private _cube: CubeService) {}
+}
+```
+
+```c#
+public class MyClass {
+    private readonly CubeService _cubeService;
+    public MyClass(CubeService cubeService) {
+        _cubeService = cubeService;
+    }
+    public Task<IDictionary> GetDepartments () => _cubeService.GetValuesAsync()
+}
+```
+
+### Components
+
+[components](./Analysis-Components)
+
+### Authorize
+
+### Axis structure
+
+Handles.
 
 Methods
 
