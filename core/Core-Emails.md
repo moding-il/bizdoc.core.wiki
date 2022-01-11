@@ -25,7 +25,7 @@ choose 'Copy Always' in its file properties.
 
 Some limitations may apply to data models to allow them to be serialized as XML. Annotate your model with XmlIgnore, XmlAttribute, XmlArray and XmlArrayItem to control the XML structure.
 
-[xsd](../../master/message.xsd)
+[xsd](../../blob/master/message.xsd)
 
 You can pass data to XML Extra node by overriding the `GetExtraDataAsync()` method of your form server-side object.
 
@@ -45,3 +45,13 @@ Attachments Policy
 ## Redirect
 
 Set `OnDeliverMessage()` on SmtpSettings.
+
+## Delay
+
+Set a delay time to outgoing emails, by setting the _Delay_ in SmtpSettings.
+
+```c#
+options.Smtp.Delay = TimeSpan.FromMinutes(1);
+```
+
+Default in 30 seconds.
