@@ -42,6 +42,7 @@ Properties
 | filters | Axes map
 | chartType | One of 'Line', 'Column', 'Area', 'Bar' or none
 | width, height | Dimensions
+| palettes | Array of colors
 
 Events
 

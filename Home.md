@@ -23,9 +23,6 @@ Angular.
 [Reports](./Reports) or
 [Utilities](./Utilities).
 [Document views](./Document-Views)
-[Types](./Types) or
-[Rules](./Rules).
-[Guides](./Guides)
 [Router](./Router)
 
 ## Authentication & Authorization

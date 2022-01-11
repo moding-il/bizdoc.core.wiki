@@ -52,8 +52,10 @@ Properties
 
 | Name | Usage |
 | -- | --
+| xAxis | Required. Primary axes name/s
 | chartType | One of 'Pie', 'Doughnut', 'HalfDoughnut' or 'Funnel'. Default to 'Pie'
 | scope | Positions, Patterns or none
+| palettes | Array of colors
 
 Events
 

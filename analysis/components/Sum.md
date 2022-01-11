@@ -36,5 +36,6 @@ Properties
 | filters | Axes map
 | indices | Index or array of indices
 | scope | Positions, Patterns or none
+| palettes | Array of colors
 
 > Period policy 'Strict' or 'Fish'.

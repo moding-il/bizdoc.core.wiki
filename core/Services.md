@@ -1,14 +1,14 @@
 | Name |Usage | Namespace
 | --- | --- | ---
-| IHttpContext | Current user identity and geo position | BizDoc.Core.Http
-| IDocumentContext | Currently handled document | BizDoc.Core.Data
-| IWorkflowInstance | Start and resume document workflow | BizDoc.Core.Workflow
+| [IHttpContext](./IHttpContext) | Current user identity and geo position | BizDoc.Core.Http
+| [IDocumentContext](./IDocumentContext) | Currently handled document | BizDoc.Core.Data
+| [IWorkflowInstance](./IWorkflowInstance) | Start and resume document workflow | BizDoc.Core.Workflow
 | IWorkflowContext | Currently running workflow context | BizDoc.Core.Workflow
-| CubeService | Query cube and currencies | BizDoc.Core.Data
-| SourceService | Retrieve data source (Type object values) | BizDoc.Core.Data
+| [CubeService](./CubeService) | Query cube and currencies | BizDoc.Core.Data
+| [DataSourceService](./DataSourceService) | Retrieve data source (Type object values) | BizDoc.Core.Data
 | Store | DbContext to BizDoc database | BizDoc.Core.Data
-| DocumentFactory | Create, update and delete document | BizDoc.Core.Data
-| IProfileManager | Access user profile | BizDoc.Core.Identity
+| [DocumentFactory](./DocumentFactory) | Create, update and delete document | BizDoc.Core.Data
+| [IProfileManager](./IProfileManager) | Access user profile | BizDoc.Core.Identity
 | IIdentityManager | Retrieve user information | BizDoc.Core.Identity
 | IEmailer | Deliver @ | BizDoc.Core.Messaging
 | ISmser | Send SMS | BizDoc.Core.Messaging

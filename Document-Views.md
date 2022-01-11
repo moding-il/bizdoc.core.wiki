@@ -21,11 +21,10 @@ Options
 
 | Name | Usage
 | -- | --
-| xAxis | Required. An axis name 
+| xAxis | Required. An axis name
 | series | Required. An axis name
 | filters | Array of axes user filter
 | indices | Index name or indices names
-| scope | 
 | aggregate | 
 | sum | Calculated row / column
 
@@ -34,6 +33,7 @@ Options
 ## Parallel
 
 View configuration:
+
 ```json
     {
       "Template": "bizdoc-parallel-view",
@@ -54,7 +54,7 @@ View configuration:
     }
 ```
 
-## Sum 
+## Sum
 
 ```json
     {
@@ -98,6 +98,7 @@ Analytics chart based on common document axes.
       }
     }
 ```
+
 Options
 
 | Name | Usage
@@ -131,7 +132,6 @@ View configuration:
 
 ## Develop
 
-
 ```ts
 import { DocumentViewComponent, DocumentModel } from '@bizdoc/core';
 @Component({ ... })
@@ -142,7 +142,9 @@ export class AppComponent implements DocumentViewComponent {
   }
 }
 ```
+
 Backing server-side.
+
 ```cs
 [View(Template = "app-my-view", Title = "My View")]
 public class MyView : ViewBase {
@@ -164,4 +166,4 @@ bizdoc.json views.
       }
     },
 ]
-``` 
+```

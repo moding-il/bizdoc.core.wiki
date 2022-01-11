@@ -7,21 +7,21 @@ BizDoc manages to following objects:
 * Widget - Dashboard tile.
 * View - Document info.
 * Utility - Administrative procedure.
-* Type - Data source of list of values.
+* [Type](./Configuration/Types) - Data source of list of values.
 * Cube - Index to form's data.
 * FlowAction - Workflow possible user option.
 * FlowNode - Workflow node.
-* Rule - Server-side JavaScript expression.
+* [Rule](./Configuration/Rules) - Server-side JavaScript expression.
 
 In addition to the managed objects above, BizDoc facilitates server side objects which doesn't have a backend object:
 
-* Folders - Trays of documents and possible display columns.
+* [Folders](./Configuration/Folders) - Trays of documents and possible display columns.
 * States - Document statuses.
 * Roles - Positions in the organization.
-* Guides - Step-by-step user guides.
+* [Guides](./Configuration/Guides) - Step-by-step user guides.
 * Currencies - Exchange rate.
 
-Managed objects accepts .Net Core services using Dependency Injection (DI). BizDoc provides its own services to access its functionalities, as listed in the [services](./Services).
+Managed objects accepts .Net Core services using Dependency Injection (DI). BizDoc provides its own services to access its functionalities, as listed in the [services](./Core/Services).
 
 BizDoc built-in objects can be found under the following namespaces:
 
