@@ -61,4 +61,4 @@ Events
 
 `explore()`
 
-See [Explore](./Explore)
+See [Explore](./Cube#explore)

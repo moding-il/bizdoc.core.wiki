@@ -157,6 +157,43 @@ public class PurchaseBackend : FormBase<PurchaseModel> {
 }
 ```
 
+## Explore
+
+Declare a model for your 3rd party objects (PO, etc.).
+
+```c#
+public class PO {
+
+}
+```
+
+Override the ExploreType() method in _cube_ object and return the model type if request matches the axes.
+
+```csharp
+public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
+  private const byte BalanceAxisPosition = 4;
+  public override ExploreType(params string[] axes) {
+      if (axes.ElementAt(BalanceAxisPosition).
+      Equals(Balance.PO.ToString())
+        return typeof(PO);
+      return base.ExploreType();
+  }
+}
+```
+
+Then, implement the CubeBase.IBrowsable&lt;T&gt; QueryAsync() on the _cube_ object to populate the 3rd party data.
+
+```csharp
+public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
+  public override async Task<IEnumerable<PO>> QueryAsync(params Axis[][] axes) {
+    ...
+  }
+}
+```
+
+The QueryAsync implementation should be able to handle different Axis kinds, including range, arrays and patterns.
+Use the CubeService.FormatAxisPhrase() method of to build an SQL phrase that supports these patterns.
+
 ## Patterns
 
 A cube may declare _patterns_. Each _pattern_ represents a set of axes values which can be assigned permissions to one or more _user roles_ and _rules_.
@@ -221,6 +258,18 @@ public class MyClass {
 
 ### Authorize
 
+### Database
+
+| Table | Usage |
+| -- | -- |
+| Entries | Cube Axes mapping for a document
+| Cube | Reflects document data from Entries table and data from 3rd party app
+| Indices | Indices for cube
+| Segments | Account segments code names (default implementation)
+| Combinations | Account segments combinations (default implementation)
+
+> As Cube and Indices tables grow significantly large, consider adding indexes to the axes you are using to filter requests.
+
 ### Axis structure
 
 Handles.
@@ -238,3 +287,11 @@ Methods
 | Negate()
 | Unwrap(params chars[])
 | Equals(Axis)
+| IsInclusive
+| IsEmpty
+
+To create an axis expression of range 1-3, but not 2, use:
+
+```c#
+Axis.Combine(Axis.FromRange(1, 3), Axis.FromValue(2).Negate());
+```

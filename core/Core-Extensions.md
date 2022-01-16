@@ -11,7 +11,7 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | AddMailExecuteGraph | Microsoft Exchange | BizDoc.Core.Exchange
 | AddMailExecutePOP3
 | AddMailExecuteIMAP
-| AddDbContext | Complementary EF context. See [Database](#database) section
+| AddDbContext | Complementary EF context. See [Database](./Core-Database)
 | AddSwagger | Swagger | BizDoc.Core.Swagger
 | AddSlack | Slack push | BizDoc.Core.Slack
 | AddTeams | Microsoft teams push | BizDoc.Core.Teams
@@ -20,5 +20,5 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | UseOracle | Oracle storage | BizDoc.Core.Oracle
 | UseDatabaseFileStore
 | UseFileSystemFileStore
-| UseComputerVision | Ocr reader | BizDoc.Invy
+| UseComputerVision | Ocr reader, see[Azure](https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/) | BizDoc.Invy
 | UseAbbyy | Ocr reader | BizDoc.Invy

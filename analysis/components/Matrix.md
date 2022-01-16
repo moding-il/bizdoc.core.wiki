@@ -76,6 +76,7 @@ Methods
 
 `refresh()`
 
+Reloads server results.
 
 `export()`
 

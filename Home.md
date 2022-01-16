@@ -6,9 +6,25 @@ C# / Angular or Flutter skills.
 
 ## Workflow
 
-Positions
+The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ user. To obtain a document from database use the `Store` service. Use [DocumentFactory](./DocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities.
 
+### Positions
+
+Workflows commonly relay on _positions_ assigned to _roles_. Users, then, can be linked to workflow by
+
+
+#### Escalation
+
+### Emails
+
+Deliver emails when a document needs signing.
 [email](./Core-Emails)
+
+Capable of examining email replies and forward workflow accordingly.
+
+### Nodes
+
+### Statistics
 
 ## Data Analysis
 

@@ -42,3 +42,85 @@ When the configuration changes, a copy of the previous configuration is kept in 
 ## Access from code
 
 IOptions\<SystemOptions>
+
+You can access BizDoc configuration file for read using `IOptions`:
+
+```c#
+public class MyClass {
+  private readonly SystemOptions _options;
+  public MyClass (IOptions<SystemOptions> options) {
+    _options = options.value;
+  }
+  private void Do() {
+    var roles = _options.Roles.Select(r => { ... });
+  }
+}
+```
+
+To modify configuration components, cast options to `IConfigureOptions`.
+
+```c#
+public class MyClass {
+  private readonly SystemOptions _options;
+  private readonly SystemConfigure _configure;
+  
+  public MyClass (IOptions<SystemOptions> options,
+     IConfigureOptions<SystemOptions> configure) {
+    _options = options.value;
+    _configure = (SystemConfigure)configure;
+  }
+  private void Do() {
+    var role = new Role {};
+    _options.Roles.Add(role);
+    role.MarkAsDirty();
+    _configure.Save(_options);
+  }
+}
+```
+
+Set component for update using MarkAsDirty() method.
+
+## Permissions
+
+BizDoc configuration components, including form, views, report, widget, utility, guide, folder and cube views, can be restricted to either roles or by a programmatic rule by setting _privileges_ in bizdoc.json file.
+
+```json
+{
+  "Forms": [
+    {
+      "Privileges": {
+          "Roles": ["role"]
+        }
+    }
+  ]
+}
+```
+
+Roles can be any _role_ defined in configuration, or identity roles, provided by identity manager.
+In additions to, privileges can be set a rule, which evaluates to a JavaScript expression.
+
+```json
+{
+  "Forms": [
+    {
+      "Privileges": {
+          "Rule": "isSystem == true"
+        }
+    }
+  ]
+}
+```
+
+Refer to [rules](./Configuration-Rules) on how to introduce new rule variables.
+
+Managed components may override base privileges check.
+A _form_, for instance, may override CanCreate() method to test for permissions.
+
+```c#
+public class MyForm : FormBase<MyModel> {
+  private readonly IHttpContext _httpContext;
+  public MyForm(IHttpContext httpContext) => _httpContext = httpContext;
+  ...
+  public override bool CanCreate => _httpContext.Identity.IsInRole("System");
+}
+```
