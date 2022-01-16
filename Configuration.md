@@ -35,9 +35,15 @@ BizDoc built-in objects can be found under the following namespaces:
 
 The configuration file is updated upon initial run by BizDoc, registering all managed objects found in any of project assemblies or referenced assemblies, by administrative utilities, or edited from test editor.
 
-When the configuration changes, a copy of the previous configuration is kept in the /backups directory.
+## Configuration file
 
-## Splitting across multiple files
+Configuration file may span across multiple files, sharing the base file name.
+
+For example, components in bizdoc.dev.json will be treated as components in bizdoc.json.
+
+Changes made to any of the configuration files from BizDoc core utilities are backed up in the /backups directory.
+
+By default, the base file name is bizdoc.json. File name can be set via program.cs AddBizDoc() options.
 
 ## Access from code
 

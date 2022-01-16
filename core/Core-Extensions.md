@@ -20,5 +20,5 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | UseOracle | Oracle storage | BizDoc.Core.Oracle
 | UseDatabaseFileStore
 | UseFileSystemFileStore
-| UseComputerVision | Ocr reader, see[Azure](https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/) | BizDoc.Invy
+| UseComputerVision | Ocr reader, see [computer-vision](https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/) | BizDoc.Invy
 | UseAbbyy | Ocr reader | BizDoc.Invy
