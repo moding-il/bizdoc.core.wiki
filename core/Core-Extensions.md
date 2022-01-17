@@ -3,14 +3,17 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | Method | Usage | Package
 | -- | -- | --
 | AddAspIdentity | User authentication | BizDoc.Core.AspIdentity
-| AddOkta | Okta authentication | BizDoc.Core.Okta
+| AddOkta | [Okta](https://www.okta.com/) authentication | BizDoc.Core.Okta
+| AddGSuite | [G-Suite](https://workspace.google.com/) | BizDoc.Core.G-Suite
 | AddOffice | 365 | BizDoc.Core.Office365
+| AddAuth0 | [Auth0](https://auth0.com/) | BizDoc.Core.OAuth0
 | AddDirectoryServices | | BizDoc.Core.DirectoryServices
 | AddEscalate | Escalate roles
-| AddSummaryMail | Send email
+| AddSummaryMail | Send email of pending documents, chats, and notifications
 | AddMailExecuteGraph | Microsoft Exchange | BizDoc.Core.Exchange
 | AddMailExecutePOP3
 | AddMailExecuteIMAP
+| UseGmailFeedback | | BizDoc.Core.G-Suite
 | AddDbContext | Complementary EF context. See [Database](./Core-Database)
 | AddSwagger | Swagger | BizDoc.Core.Swagger
 | AddSlack | Slack push | BizDoc.Core.Slack
@@ -18,7 +21,7 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | AddExchangeRate | Currency exchange rate from [data.fixer.io](http://data.fixer.io)
 | UseSqlServer | Microsoft Sql Server storage
 | UseOracle | Oracle storage | BizDoc.Core.Oracle
-| UseDatabaseFileStore
-| UseFileSystemFileStore
+| UseDatabaseFileStore | Save attachments in database.
+| UseFileSystemFileStore | Save attachments as OS files.
 | UseComputerVision | Ocr reader, see [computer-vision](https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/) | BizDoc.Invy
 | UseAbbyy | Ocr reader | BizDoc.Invy

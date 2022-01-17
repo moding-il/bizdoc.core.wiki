@@ -2,37 +2,45 @@ Welcome to the BizDoc wiki!
 
 BizDoc framework.
 
-C# / Angular or Flutter skills.
+Server. C#
+
+Angular or Flutter.
 
 ## Workflow
 
-The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ user. To obtain a document from database use the `Store` service. Use [DocumentFactory](./DocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities.
+The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ users.
+To obtain a document or recipient use the [Store](./Core-Database) service.
+
+Use [DocumentFactory](./DocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities.
+
+Extend functionality to workflow by implementing FlowNode and FlowAction.
 
 ### Positions
 
-Workflows commonly relay on _positions_ assigned to _roles_. Users, then, can be linked to workflow by
+Workflows commonly relay on _positions_ assigned to _roles_.
+Positions may apply to a group of values, or pattern.
+Add roles as w/f nodes.
 
+### Escalation
 
-#### Escalation
+Set escalation duration and _role_ in w/f properties. Escalation using AddEscalate() in program.cs.  
 
 ### Emails
 
 Deliver emails when a document needs signing.
-[email](./Core-Emails)
+See [email](./Core-Emails) options.
 
-Capable of examining email replies and forward workflow accordingly.
-
-### Nodes
-
-### Statistics
+Listen to email reply and forward workflow accordingly by utilizing one of the [email jobs](./Core-Extensions).
 
 ## Data Analysis
 
+[Cube](./Cube).
+
 Scope.
 
-Presentation [views](./Cube/#Views).
+Dashboard. Extend.
 
-[Cube](./Cube).
+Web app [views](./Cube/#Views).
 
 ## Web app
 
@@ -40,15 +48,16 @@ Angular.
 [Forms](./Forms),
 [Reports](./Reports) or
 [Utilities](./Utilities).
-[Document views](./Document-Views)
-[Cube](./webapp/CubeService)
+[Document views](./Document-Views) and
+[Cube](./CubeService)
 
-[Angular](./Angular)
-[Packages](./Core-Packages)
+Writing [guidelines](./Angular).
+
+Support [packages](./Angular-Packages).
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), OAuth0, [G-Suite](https://www.nuget.org/packages/BizDoc.Core.G-Suite), Monday.com or credentials.
+[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), [OAuth0](), [G-Suite](https://www.nuget.org/packages/BizDoc.Core.G-Suite), Monday.com or credentials.
 
 ## Social Hosting
 

@@ -1,13 +1,13 @@
-## Store
+## Storage
 
-`UseFileSystemFileStore()` or `UseDatabaseFileStore()`.
+`UseFileSystemFileStore()`, `UseDatabaseFileStore()` or `UseAzureFileStore()`.
 
 ## Inline
 
 ```html
 <form [formGroup]=form>
-<bizdoc-file-upload multiple accept=".pdf"
-    formControlName="license">
+    <bizdoc-file-upload multiple accept=".pdf" formControlName="license">
+    </bizdoc-file-upload>
 </form>
 ```
 
@@ -21,7 +21,7 @@ export class MyComponent {
 }
 ```
 
-## Private
+> Inline attachments are _private_.
 
 ## API
 
@@ -77,7 +77,7 @@ export interface MyModel {
 }
 ```
 
-### Intercept upload
+### Intercept upload in form
 
 ```c#
 public class MyBackend : FormBase<MyModel> {
