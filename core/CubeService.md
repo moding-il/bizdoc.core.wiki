@@ -27,7 +27,7 @@ foreach (var entry in figures) {
 }
 ```
 
-## Format Axes
+##  
 
 ```c#
 public partial class TxCube : CubeBase, CubeBase.IBrowsable<PO>
@@ -50,4 +50,4 @@ public partial class TxCube : CubeBase, CubeBase.IBrowsable<PO>
 }
 ```
 
-> SQL phrase EQUALS, IN(), NOT, AND/OR LIKE, BETWEEN based on [Axis](./Cube#Axis-structure).
+> SQL phrase EQUALS, IN(), NOT, AND/OR LIKE, BETWEEN based on [Axis](./Core-Axis).
