@@ -1,8 +1,9 @@
 Welcome to the BizDoc wiki!
 
-BizDoc framework.
+BizDoc framework allows.
 
-Server. C#
+Server. DI [services](./Core-Services)
+C#.
 
 Angular or Flutter.
 
@@ -11,7 +12,7 @@ Angular or Flutter.
 The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ users.
 To obtain a document or recipient use the [Store](./Core-Database) service.
 
-Use [DocumentFactory](./DocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities.
+Use [DocumentFactory](./DocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities. The workflow instance share context via the IWorkflowContext service.
 
 Extend functionality to workflow by implementing FlowNode and FlowAction.
 

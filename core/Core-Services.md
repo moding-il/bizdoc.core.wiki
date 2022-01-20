@@ -6,7 +6,7 @@
 | IWorkflowContext | Currently running workflow context | BizDoc.Core.Workflow
 | [CubeService](./CubeService) | Query cube and currencies | BizDoc.Core.Data
 | [DataSourceService](./DataSourceService) | Retrieve data source (Type object values) | BizDoc.Core.Data
-| Store | DbContext to BizDoc database | BizDoc.Core.Data
+| [Store](./Core-Database) | DbContext to BizDoc database | BizDoc.Core.Data
 | [DocumentFactory](./DocumentFactory) | Create, update and delete document | BizDoc.Core.Data
 | [IProfileManager](./IProfileManager) | Access user profile | BizDoc.Core.Identity
 | IIdentityManager | Retrieve user information | BizDoc.Core.Identity

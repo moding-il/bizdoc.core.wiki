@@ -1,14 +1,15 @@
+BizDoc analysis _cube_.
+
+DI [CubeService](./CubeService).
+
 ## Scopes
 
-_Positions_, _Patterns_.
-
-### Positions
-
-### Patterns
+_Positions_, _Patterns_ or none.
+Set Cube Scope property in bizdoc.json file.
 
 ```json
 {
-    "Mode": "Patterns"
+  "Mode": "Positions"
 }
 ```
 
@@ -192,7 +193,7 @@ public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
 ```
 
 The QueryAsync implementation should be able to handle different Axis kinds, including range, arrays and patterns.
-Use the CubeService.FormatAxisPhrase() method of to build an SQL phrase that supports these patterns.
+Use the [CubeService.FormatAxesPhrase()](./CubeService#Format-Axis) method of to build an SQL phrase that supports these patterns.
 
 ## Patterns
 

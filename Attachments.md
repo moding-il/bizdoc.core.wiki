@@ -62,18 +62,18 @@ public class MyModel {
 }
 ```
 
-> Use `int` as property name for single attachment or a collection of `int` for multiple.
+> Use `int` as property type for single attachment or a collection of `int` for multiple.
 
 Angular
 
 ```ts
 export class MyComponent implements FormComponent<MyModel> {
     onBind(data: DocumentModel<MyModel>) {
-        data.attachments.filter(a=> (a.mode & AttachmentMode.CheckedOut) == AttachmentMode.CheckedOut).forEach( a=> ...);
+        data.attachments.filter(a=> a.checkedOut).forEach( a=> ...);
     }
 }
 export interface MyModel {
- license: number[]
+ licensePapers: number[]
 }
 ```
 
