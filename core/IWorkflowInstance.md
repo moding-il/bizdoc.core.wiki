@@ -28,3 +28,5 @@ Properties
 | Connectors
 | Recipients
 | Log
+
+The elements of the workflow info has an Estimate property indicating the element is a future route.

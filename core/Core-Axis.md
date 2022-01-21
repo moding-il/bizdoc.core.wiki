@@ -1,4 +1,4 @@
-Handles.
+Represent a value or combination of values.
 
 Methods
 
