@@ -27,7 +27,9 @@ Some limitations may apply to data models to allow them to be serialized as XML.
 
 [xsd](../blob/master/message.xsd)
 
-You can pass data to XML Extra node by overriding the `GetExtraDataAsync()` method of your form server-side object.
+## Extra
+
+You can pass extra data to XML by overriding the `GetExtraDataAsync()` method in your form server-side component and reading the data from XML Extra node.
 
 ## Attachments
 
