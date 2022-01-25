@@ -1,6 +1,6 @@
 BizDoc extension for Monday enable interacting with BizDoc *components* embedded into Monday.com user interface:
 
-# Setup
+## Setup
 
 1. Install Nuget:
 
@@ -8,7 +8,7 @@ BizDoc extension for Monday enable interacting with BizDoc *components* embedded
 dotnet add package BizDoc.Core.Monday
 ```
 
-2.  Create Monday app.
+2. Create Monday app.
 
 Add `me.read`, `users.read`, `teams.read` scopes. Set redirect uri to server.
 
@@ -33,9 +33,61 @@ Add `me.read`, `users.read`, `teams.read` scopes. Set redirect uri to server.
 
 Replace the client-id, client-secret and api-key above with those of your Monday app.
 
-> If you wish to implement a custom Identity Provider, replace the UseIdentityProvider() with AddBizDoc().UseIdentityProvider<MyProvider>() and implement your provider as MyProvider.
+> If you wish to implement a custom Identity Provider, replace the UseIdentityProvider() with AddBizDoc().UseIdentityProvider\<MyProvider>() and implement your provider as MyProvider.
 
-4. Utilize `MondayService` service to create an Item in Monday.
+4. Install Angular library.
+
+```bash
+npm i @bizdoc/monday
+```
+
+in app.module, add:
+
+```typescript
+import { MondayModule } from '@bizdoc/monday';
+
+ MondayModule.forRoot({
+   clientId: 'client-id',
+   components: [...]
+})
+```
+
+Register your implementation components in forRoot() components as you would in BizDocModule.
+
+Replace the implementation of app.component with the following:
+
+```html
+<bizdoc-monday></bizdoc-monday>
+```
+
+Style in angular.json:
+
+```json
+  "styles": [
+    "~@bizdoc/monday/assets/themes/light.min.css",
+    "src/main.scss"
+  ]
+```
+
+## Monday App Features
+
+Map Monday app features to BizDoc urls.
+
+| Url | Purpose
+| -- | --
+| /board | Folders and documents
+| /cube/{cube-name}/v/{view-name} | Cube
+| /item | BizDoc document of the active Monday _item_ *
+| /report/{report-name} | Report
+| /widget/{widget-name} | Widget
+
+* Item must have a _bizdoc_id_ column that holds the document id.
+* Items created by `MondayService` are set with BizDoc id.
+
+
+## MondayService
+
+Utilize `MondayService` service to create an Item in Monday.
 
 ```c#
 public class MyForm : FormBase<MyFormModel> {
@@ -51,4 +103,4 @@ public class MyForm : FormBase<MyFormModel> {
 }
 ```
 
-Call ChangeItemStauseAsync() and UpdateItemAsync() to to change state or add an update.
+Call ChangeItemStatusAsync() and UpdateItemAsync() to to change state or add an update.

@@ -31,7 +31,6 @@ To use GMail for outgoing emails, add:
        UseEmailer();
 ```
 
-
 ## Email Feedback
 
 To pull email reply, add the following:
@@ -41,10 +40,9 @@ To pull email reply, add the following:
        UseGMailFeedback();
 ```
 
-
 ## Authentication
 
-To use OAuth2 authentication, add the following:
+To use OAuth authentication, add the following:
 
 ```c#
   services.AddBizDoc().
