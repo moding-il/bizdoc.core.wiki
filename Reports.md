@@ -32,7 +32,11 @@ public class MyReport : ReportBase<MyReportArgsModel, MyReportDataModel>
 
 The above PopulateAsync method accepts MyReportArgsModel and returns a list of MyReportDataModel retrieved from database.
 
-A report object may have an Angular component presenting it. In which case, the component should implement the IReportComponent\<T\>.
+> Annotate model properties with Display and DataType attributes to control their layout.
+
+## Angular
+
+To create a custom web app report, add an Angular component and implement IReportComponent\<T\>.
 
 ```typescript
 import {ReportComponent, BizDoc, ReportRef} from '@bizdoc/core';
@@ -51,29 +55,20 @@ interface MyReportArgs { ... }
 
 The MyReportModel and MyReportArgs above maps to the server-side models.
 
-The `ReportRef` enables the report to access executing context, such as subscribing to report progress events of the server-side.
-
 If no Angular component is registered for the report, BizDoc treats the model properties as columns and the arguments as filters.
 
-> Annotate model properties with Display and DataType attributes to control their layout.
+### ReportRef
+
+The `ReportRef` enables the report to access executing context, such as report progress event and resize.
+
+### Arguments
 
 You can also customize the arguments pane by implementing IArgumentComponent\<T\> and annotating the arguments model with the Template attribute.
 
+## Options
+
+Set the Options node in bizdoc.json to pass values to the report backend properties.
+
 ## Built-in reports
 
-```json
-{"Reports": [{
-  "Type": "BizDoc.Configuration.Reports.CubeChartUsage",
-  "Name": "cube-chart-usage",
-  "Title": "ChartUsage",
-  "Options": {
-    "Series": [
-      "year",
-      "month"
-    ],
-    "ChartType": "Column",
-    "Collapse": true
-  }
-}]
-}
-```
+[CubeUsage](./CubeUsage) and [CubeDocuments](./CubeDocuments)

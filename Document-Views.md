@@ -25,7 +25,7 @@ Options
 | series | Required. An axis name
 | filters | Array of axes user filter
 | indices | Index name or indices names
-| aggregate | 
+| aggregate |
 | sum | Calculated row / column
 
 `sum`
@@ -107,7 +107,7 @@ Options
 | series
 | aggregate
 | chartType
-| indices | 
+| indices |
 
 ## Pivot
 
@@ -130,7 +130,17 @@ View configuration:
     }
 ```
 
-## Develop
+## Develop a view
+
+Backing server-side.
+
+```cs
+[View(Template = "app-my-view", Title = "My View")]
+public class MyView : ViewBase {
+}
+```
+
+Angular
 
 ```ts
 import { DocumentViewComponent, DocumentModel } from '@bizdoc/core';
@@ -143,27 +153,21 @@ export class AppComponent implements DocumentViewComponent {
 }
 ```
 
-Backing server-side.
-
-```cs
-[View(Template = "app-my-view", Title = "My View")]
-public class MyView : ViewBase {
-}
-```
-
 > Template name on both Angular side and server-side has to match.
 
-bizdoc.json views.
+### Options
+
+bizdoc.json `Views`.
 
 ```json
   "Views": [
     {
       "Template": "app-my-view",
-      "Type": "MyView",
+      "Type": "MyProject.MyView",
       "Name": "myView",
       "Title": "My View",
       "Options": {
       }
-    },
+    }
 ]
 ```

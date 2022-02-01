@@ -40,7 +40,7 @@ Properties
 | indices | Index or array of indices
 | scope | Positions, Patterns or none
 | filters | Axes map
-| chartType | One of 'Line', 'Column', 'Area', 'Bar' or none
+| chartType | 'Line', 'Column', 'Area', 'Bar' or none
 | width, height | Dimensions
 | palettes | Array of colors
 
