@@ -71,4 +71,4 @@ Set the Options node in bizdoc.json to pass values to the report backend propert
 
 ## Built-in reports
 
-[CubeUsage](./CubeUsage) and [CubeDocuments](./CubeDocuments)
+[usage](./CubeUsage), [documents](./CubeDocuments) and [tasks](./Tasks)
