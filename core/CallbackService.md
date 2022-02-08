@@ -9,12 +9,14 @@ public class MyForm : FormBase<MyModel> {
         _callback = callback;
     }
     private void ForwardMessage(object obj) {
-        _callback.Deliver(obj);
+        _callback.Trigger(obj);
     }
 }
 ```
 
-In Angular, listen to incoming messages.
+## Web app
+
+listen to incoming messages.
 
 ```typescript
 export class MyFormComponent implements FormComponent<any> {
