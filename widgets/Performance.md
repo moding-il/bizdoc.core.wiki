@@ -3,7 +3,7 @@ Compare performance.
 ```json
 {
   "Template": "bizdoc-cube-compare",
-  "Type": "BizDoc.Configuration.Widgets.Performance",
+  "Type": "BizDoc.Configuration.Widgets.CubePerformance",
   "Name": "cube-compare",
   "Title": "CubePerformance",
   "ResourceType": "BizDoc.Core.Resources.Strings",
