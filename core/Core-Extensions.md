@@ -9,6 +9,7 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | AddAuth0 | [Auth0](https://auth0.com/) | BizDoc.Core.OAuth0
 | AddDirectoryServices | | BizDoc.Core.DirectoryServices
 | AddEscalate | Escalate roles
+| AddNudget | Nudge pending recipients.
 | AddSummaryMail | Send email of pending documents, chats, and notifications
 | AddMailExecuteGraph | Microsoft Exchange | BizDoc.Core.Exchange
 | AddMailExecutePOP3
