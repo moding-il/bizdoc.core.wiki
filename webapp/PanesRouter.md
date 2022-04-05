@@ -77,15 +77,17 @@ Policy can be a combination of:
 
 | Name | Usage
 | -- | --
-| Replace | Replace existing pane
+| Pane | Append pane
 | Clear | Clear opend panes
-| Defer | Add  
-| Sequence | Add next to current one
-| Scope | Add at the end of scope
+| Defer | Add 
 | Tab | Add as tab
-| Expandable | Pane can be expanded
+| Expandable | Tab can be expanded to a pane
+| Pinnable
+| Dismissable | Enable tab close 
+| Dialog | Tab
+| Stretch | Balance panes and tabs resize
 
-Default is _Replace_.
+Default is _Pane_.
 
 PanesRouter can navigate to either a pre-registered path or a component. To navigate to a path, register the path in your AppModule. Use : to insert a parameter to path.
 
