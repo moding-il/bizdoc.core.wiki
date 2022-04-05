@@ -40,13 +40,18 @@ Properties
 
 | Name | Usage
 | -- | --
+| instance | Component instance
+| mode | `pane` or `tab`
 | data | Snapshot
 | params | Snapshot
 | queryParams | Snapshot
+| route | PaneRoute configuration
 
 Events
 
 `resize`
+
+`modeChange`
 
 `dataChange`
 
