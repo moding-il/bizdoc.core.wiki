@@ -37,11 +37,13 @@ Context of the currently executing w/f.
 
 | Name | Usage
 | -- | --
-| Jump() |
 | Time
-| Throw() | Raise an exception
-| Resume()
-| Pause()
+| Pause() | Pause flow.
+| Resume() | Resume flow.
+| Jump() | Skip current node.
 | Note | Set a note in document log record of the executing action or node
-| GetActionArgs<T>
+| NodeId | Executing node id in diagram.
+| ActionId | Executing action id, if executing.
+| GetActionArgs\<T> | Get the executing action arguments.
 | ExecutionMode | Trace, Info or Realtime
+| Throw() | Raise an exception
