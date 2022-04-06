@@ -33,3 +33,44 @@ public class MyService {
 ```
 
 ## Document chaining
+
+In some scenarios, documents may be linked to other documents.
+
+When documents are created using DocumentFactory service, it may receive a _parentId_ argument.
+
+```c#
+await _documentFactory.CreateAsync("myForm", new MyModel {}, parentId);
+```  
+
+You can access the parent id from IDocumentContext service.
+
+```c#
+public class MyForm : FormBase<MyModel> {
+  public override async Task FlowResumeAsync([NotNull] MyFormModel model)
+  {
+    var parentId = _documentContext.Document.ParentId;
+    // retrieve chained documents
+    var children = from document in _store.Documents where document.ParentId == parentId select document;
+  }
+}
+```
+
+In an Angular component, you can then retrieve the document chain.
+
+```typescript
+  onBind(data: DocumentModel<any>) { 
+    data.children.forEach(c=> …);
+    
+    let parent = data.parent;
+    while (parent) {
+        parent = parent.parent;
+    }
+  }
+
+  /***
+  * get full document info
+  */
+  onChainExpand(id: number) {
+    this._ documentInfo.get(id).subscribe((d: DocumentModel) => …);
+  }
+```
