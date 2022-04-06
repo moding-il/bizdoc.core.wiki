@@ -5,7 +5,7 @@ Methods
 | Document Document |
 | Recipient? Recipient |
 | Form Configuration |
-| [IWorkflowInstance](./IWorkflowInstance) Workflow |
+| [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() |
 | DateTimeOffset Time |
 | CanViewAsync() |
 | T GetInstance\<T>() where T : IForm |
@@ -23,4 +23,6 @@ Methods
 | CheckOutAsync(attachmentId) |
 | DeleteFileAsync(fileId) |
 | UpdateEventAsync(id) |
-| Axis[] GetAxes(string cube) |
+| GetAxes(string cube) | Array of Axis
+| IsDirty | Readonly
+| MarkAsDirty() |
