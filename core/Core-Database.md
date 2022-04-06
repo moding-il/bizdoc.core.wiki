@@ -1,19 +1,3 @@
-Access database context as DI service.
-
-```c#
-using BizDoc.Core.Data;
-public class MyClass {
-    private readonly Store _store;
-    public MyClass(Store store) {
-        _store = store;
-    }
-    private void MyMethod() {
-        var docs = _store.Documents.Where(d=> d.Issued >= DateTime.UtcNow.AddMonth(-1));
-        ...
-    }
-}
-```
-
 ## Objects
 
 | Table | Usage |
@@ -34,9 +18,27 @@ public class MyClass {
 | Devices | (Internal, registry of user devices)
 | Sequences | (Internal, unique form sequence)
 
+## Programming
+
 To manipulate documents and document -related data such as recipients and attachments use [DocumentFactory](./DocumentFactory). To access cube use [CubeService](./CubeService).
 
-The Entries and Cube can be cleared generated again by triggering DocumentFactory.SynchronizeMappingAsync().
+The Entries and Cube can be reevaluated by triggering DocumentFactory.SynchronizeMappingAsync() from /recurringjobs.
+
+Access database context as DI service.
+
+```c#
+using BizDoc.Core.Data;
+public class MyClass {
+    private readonly Store _store;
+    public MyClass(Store store) {
+        _store = store;
+    }
+    private void MyMethod() {
+        var docs = _store.Documents.Where(d=> d.Issued >= DateTime.UtcNow.AddMonth(-1));
+        ...
+    }
+}
+```
 
 ## Low-Level Access
 
