@@ -31,7 +31,20 @@ You can set a guide to a form, report, utility, widget or cube view.
 ]
 ```
 
-You can set a guide at runtime using `FormRef`, `ReportRef`, `WidgetRef` or `UtilityRef`. For example, a form may provide different guide for line view and header view, or a different guide per user role.
+## Tip
+
+Make your component user aware.
+
+```html
+<bizdoc-help-tip name="my-guide"></bizdoc-help-tip>
+```
+
+## API
+
+Inject the `GuideService` to start a guide from code.
+
+You can change a component guide at runtime using it's reference (`FormRef`, `ReportRef`, `WidgetRef` or `UtilityRef`). 
+For example, a form may provide different guide for line view and header view, or a different guide per user role.
 
 ```ts
 import {} from '@bizdoc/core';
