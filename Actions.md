@@ -5,8 +5,9 @@ Options.
 ```json
 {
   "Actions": [{
-    "Name": "myAction",
+    "Name": "Reroute",
     "Options": {
+      "Roles": ["directManager"]
     }
   }]
 }
@@ -24,11 +25,13 @@ Ends w/f and change document state.
 
 ### Reroute
 
-Restarts the w/f from beginning.
+Restarts the w/f from beginning. Open to all pending recipients.
 
 #### Options
 
 Set the `States` option to control the state in which documents may reside.
+
+Set `Roles` to acting roles.
 
 ## Log
 
