@@ -17,20 +17,20 @@ public class Form {
 
 | Name | Usage
 | -- | --
-| Document Document |
-| Recipient? Recipient |
-| Form Configuration |
-| [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() |
-| DateTimeOffset Time |
+| Document | Document 
+| Recipient? | Recipient if applicable
+| Form | Configuration
+| [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() | W/F instance
+| Time | Scope execution time
 | CanViewAsync() |
-| T GetInstance\<TForm>() where TForm : IForm |
+| T GetInstance\<TForm>() | Form component instance
 | T GetModel\<TModel>() |
 | SetModel\<TModel>(TModel obj) |
 | T GetOriginalModel\<TModel>() |
 | GetExtraDataAsync\<TExtra>() |
 | GetExtraDataAsync() |
-| ChangeStateAsync(string state) |
-| ChangeStateAsync(string state, string nodeId) |
+| ChangeStateAsync(state) |
+| ChangeStateAsync(state, nodeId) |
 | UploadAsync(IEnumerable\<IFormFile>) |
 | UploadAsync(IEnumerable\<IFormFile>, AttachmentMode) |
 | DownloadAsync(name, time) |
@@ -39,5 +39,5 @@ public class Form {
 | DeleteFileAsync(fileId) |
 | UpdateEventAsync(id) |
 | GetAxes(string cube) | Array of Axis
-| IsDirty | Readonly
+| IsDirty | Read only
 | MarkAsDirty() |
