@@ -1,4 +1,19 @@
-Methods
+Service to access active document context.
+
+```c#
+public class Form {
+  private readonly IDocumentContext _ctx;
+
+  public Form(IDocumentContext ctx) {
+    _ctx = ctx;
+  }
+  private bool Test() {
+    return _ctx.GetModel<FormModel>().IsUrgent;
+  }
+}
+```
+
+## Methods
 
 | Name | Usage
 | -- | --
@@ -8,11 +23,11 @@ Methods
 | [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() |
 | DateTimeOffset Time |
 | CanViewAsync() |
-| T GetInstance\<T>() where T : IForm |
-| T GetModel\<T>() |
-| SetModel\<T>(T obj) |
-| T GetOriginalModel\<T>() |
-| GetExtraDataAsync\<T>() |
+| T GetInstance\<TForm>() where TForm : IForm |
+| T GetModel\<TModel>() |
+| SetModel\<TModel>(TModel obj) |
+| T GetOriginalModel\<TModel>() |
+| GetExtraDataAsync\<TExtra>() |
 | GetExtraDataAsync() |
 | ChangeStateAsync(string state) |
 | ChangeStateAsync(string state, string nodeId) |
