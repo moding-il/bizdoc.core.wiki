@@ -25,7 +25,8 @@ public class Form {
 | CanViewAsync() |
 | T GetInstance\<TForm>() | Form component instance
 | T GetModel\<TModel>() |
-| SetModel\<TModel>(TModel obj) |
+| SetModel\<TModel>(TModel) |
+| HasRule(name) | Test rule
 | T GetOriginalModel\<TModel>() |
 | GetExtraDataAsync\<TExtra>() |
 | GetExtraDataAsync() |
