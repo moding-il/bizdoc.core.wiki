@@ -6,6 +6,7 @@ Methods
 | bool AuthorizeAsync(cube, AxesMap) | 
 | decimal UsageAsync(cube, params Axis[]) | 
 | decimal UsageAsync(cube, axes) | Tuple
+| decimal CalculateAsync(cube, index, params Axis[]) |
 | IDictionary\<string, decimal> UsageAsync(cube, xAxis, params Axis[]) | 
 | IDictionary\<string, decimal> UsageAsync(cube, xAxis, yAxis, params Axis[]) | 
 | decimal IndexAsync(cube, name, params Axis[]) | 
