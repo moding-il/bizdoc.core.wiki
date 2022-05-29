@@ -9,7 +9,7 @@ Download and install [k6](https://k6.io/).
 Command-line syntax:
 
 ```bash
-> k6 run [--iterations 10] [--vus 10] [-e TESTS=...] [-e FORMS=...] [-e ACTION=...] .\tests.js --out=tests.csv
+> k6 run [--iterations 10] [--vus 10] -e HOSTNAME=localhost:8080 [-e TESTS=...] [-e FORMS=...] [-e ACTION=...] .\tests.js --out=tests.csv
 ```
 
 Parameters:
