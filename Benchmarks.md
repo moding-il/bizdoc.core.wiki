@@ -1,6 +1,6 @@
 Load testing.
 
-## Prerequisits
+## Prerequisites
 
 Download and install [k6](https://k6.io/).
 
