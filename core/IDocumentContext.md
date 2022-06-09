@@ -43,3 +43,12 @@ public class Form {
 | GetAxes(cube) | Consolidate axis
 | IsDirty | Read only
 | MarkAsDirty() |
+
+### Query cube
+
+Use GetCubeValueAsync method to get available cub value.
+
+For example, to obtain available budget mapped to current document by year and quarter, use a line similar to this.
+
+```c#
+var available = await _ctx.GetCubeValueAsync("cube", "budget", "year", "quarter");
