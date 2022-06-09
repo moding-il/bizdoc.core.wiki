@@ -39,6 +39,7 @@ public class Form {
 | CheckOutAsync(attachmentId) |
 | DeleteFileAsync(fileId) |
 | UpdateEventAsync(id) |
-| GetAxes(string cube) | Array of Axis
+| GetCubeValueAsync(cube, indices, axes);
+| GetAxes(cube) | Consolidate axis
 | IsDirty | Read only
 | MarkAsDirty() |
