@@ -35,6 +35,9 @@ export class CustomersDesignerComponent implements ElementDesignerComponent {
   });
 }
 ```
+
+Inject `DesignerRef` to access the set of configuration.
+ 
 Note the BizDoc selector has the name of the template defined in class.
 
 In app.module, add component to BizDocModule.
