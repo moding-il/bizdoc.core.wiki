@@ -25,18 +25,18 @@ interface MyFormModel {
 
 ## Privileges
 
-Add _rules_ to form configuration.
+Add _rules_ to form configuration using Architecture tool.
+Rules will show in bizdoc.json configuration file.
 
 ```json
 {
   "Forms":[{
-  "Rules": {
-    "myField": {
-      "Roles": [
-        "role1"
-      ]
-    }
-  },
+  "Rules": [
+    "Name": "myField",
+    "Roles": [
+      "role1"
+    ]
+  }],
   "Name": "myForm"
 }]
 }
