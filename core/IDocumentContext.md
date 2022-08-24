@@ -26,7 +26,7 @@ public class Form {
 | T GetInstance\<TForm>() | Form component instance
 | T GetModel\<TModel>() |
 | SetModel\<TModel>(TModel) |
-| HasRule(name) | Test rule
+| HasPrivilege(name) | Test rule
 | T GetOriginalModel\<TModel>() |
 | GetExtraDataAsync\<TExtra>() |
 | GetExtraDataAsync() |
