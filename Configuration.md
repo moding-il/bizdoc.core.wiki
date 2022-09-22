@@ -5,13 +5,15 @@ BizDoc manages to following objects:
 * Form - Application details.
 * Report - Retrieve and present data.
 * Widget - Dashboard tile.
-* View - Document info.
-* Utility - Administrative procedure.
+* View - Document perspective.
+* Tool - Administrative procedure.
 * [Type](./Configuration-Types) - Data source of list of values.
-* Cube - Index to form's data.
-* FlowAction - Workflow possible user option.
+* Cube - Analysis model of form's content.
+* FlowAction - Workflow user option.
 * FlowNode - Workflow node.
-* [Rule](./Configuration-Rules) - Server-side JavaScript expression.
+* [Rule](./Configuration-Rules) - Server-side expression.
+* Listing - Source for universal search.
+* Policy - General purpose settings instance.
 
 In addition to the managed objects above, BizDoc facilitates server side objects which doesn't have a backend object:
 
