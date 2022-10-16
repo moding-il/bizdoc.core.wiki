@@ -29,8 +29,8 @@ Access database context as DI service.
 ```c#
 using BizDoc.Core.Data;
 public class MyClass {
-    private readonly Store _store;
-    public MyClass(Store store) {
+    private readonly IDocumentStorage _store;
+    public MyClass(IDocumentStorage store) {
         _store = store;
     }
     private void MyMethod() {
