@@ -11,6 +11,7 @@
 | CombinationPicker | Form field \<bizdoc-combination-picker formControlName="accountCode">
 | CombinationPool | _Constraints_ \<bizdoc-combination-pool [formGroup]=form\>
 | FileUpload | \<bizdoc-file-upload\>
+| SignatureInput | \<bizdoc-signature\>
 
 ```html
 <mat-form-field>
@@ -56,8 +57,10 @@ Inject.
 | FormRef\<T>
 | ReportRef\<T>
 | PaneRef\<T>
+| WidgetRef\<T>
 | DocumentViewRef\<T>
 | UtilityRef\<T>
+| DesignerRef\<T>
 
 ## Pipes
 
@@ -70,6 +73,7 @@ Inject.
 | RolePipe
 | FormPipe
 | ArraySortPipe
+| l18n
 
 ```html
 <div *ngFor='let userId of userIds'>

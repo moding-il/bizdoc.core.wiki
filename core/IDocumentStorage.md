@@ -1,12 +1,12 @@
-## Objects
+## Database Objects
 
 | Table | Usage |
 | -- | -- |
 | Documents | Document header and data model
-| Recipients | Document recipients
-| Events | Events of documents
-| Locations | Document geo data
-| Attachments | Document attachments (Using BizDocService.UseDatabaseFileStore)
+| Recipients | Document's recipients
+| Events | Document's Events 
+| Locations | Document's geo data
+| Attachments | Document's attachments (Using BizDocService.UseDatabaseFileStore)
 | Comments | Comments of documents
 | Entries | Cube Axes mapping for a document
 | Log | Document log. May be one of ActionTaken, Submit, Escalate, ModelChange, Download, Vote, CheckOut, CheckIn, StateChange or Move. Log models can be found in BizDoc.Core.Data.Models.Log namespace.
