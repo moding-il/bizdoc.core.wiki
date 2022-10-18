@@ -19,6 +19,12 @@
 </mat-form-field>
 ```
 
+### Guide tip
+
+```html
+<bizdoc-help-tip name="guide">
+```
+
 ### Tooltip
 
 ```html
