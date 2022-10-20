@@ -17,9 +17,9 @@ Methods
 
 ```c#
 public class MyService {
-    private readonly Store _store;
-    private readonly Store _factory;
-    public MyService(Store store, DocumentFactory factory) {
+    private readonly IDocumentStorage _store;
+    private readonly IDocumentFactory _factory;
+    public MyService(IDocumentStorage store, IDocumentFactory factory) {
         _store = store;
         _factory = factory;
     }
@@ -36,7 +36,7 @@ public class MyService {
 
 In some scenarios, documents may be linked to other documents.
 
-When documents are created using DocumentFactory service, it may receive a _parentId_ argument.
+When documents are created using IDocumentFactory service, it may receive a _parentId_ argument.
 
 ```c#
 await _documentFactory.CreateAsync("myForm", new MyModel {}, parentId);

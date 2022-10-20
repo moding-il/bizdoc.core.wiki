@@ -10,9 +10,9 @@ Angular or Flutter.
 ## Workflow
 
 The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ users.
-To obtain a document or recipient use the [DocumentStorage](./IDocumentStorage) service.
+To obtain a document or recipient use the [IDocumentStorage](./IDocumentStorage) service.
 
-Use [DocumentFactory](./IDocumentFactory) to get a runtime context [DocumentContext](./IDocumentContext) of a document, and [WorkflowInstance](./IWorkflowInstance) to access its w/f functionalities. The workflow instance share context via the IWorkflowContext service.
+Use [IDocumentFactory](./IDocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities. The workflow instance share context via the IWorkflowContext service.
 
 Extend functionality to workflow by implementing FlowNode and FlowAction.
 
