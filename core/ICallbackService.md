@@ -1,11 +1,10 @@
 Forward server message to form component.
 
-Use the Deliver method to forward message of any serializable type.
 
 ```c#
 public class MyForm : FormBase<MyModel> {
-    private readonly CallbackService _callback;
-    public MyForm(CallbackService callback) {
+    private readonly ICallbackService _callback;
+    public MyForm(ICallbackService callback) {
         _callback = callback;
     }
     private void ForwardMessage(object obj) {
@@ -13,6 +12,8 @@ public class MyForm : FormBase<MyModel> {
     }
 }
 ```
+
+Use the Deliver method to forward message of any serializable type.
 
 ## Web app
 

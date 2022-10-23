@@ -26,14 +26,10 @@ public class MyClass {
 ```c#
 public class MyClass {
     ...
-    public void Update() {
-        var profile = _profileManager.Get(aUserId);
-        profile.Set(new MySettings {
-            IsAvailable = true
-        });
-        _profileManager.Persist(profile);
-         ...
-        var settings = profile.Get<MySettings>();
+    public void Update(string userId) {
+        var profile = _profileManager.Get<MySettings>(userId);
+        profile.MyProperty = true;
+        _profileManager.Set(profile, userId);
         Console.Write(settings.IsAvailable);
     }
 }
