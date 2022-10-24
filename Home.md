@@ -2,12 +2,31 @@ Welcome to the BizDoc wiki!
 
 BizDoc framework allows.
 
-Server. DI [services](./Core-Services)
-C#.
+Server. DI [services](./Core-Services) C#.
 
 Angular or Flutter.
 
-## Workflow
+## Components
+
+The foundation components BizDoc supports:
+
+Action,
+FlowNode,
+Form,
+Attribute,
+Cube,
+View,
+Widget,
+Report,
+Utility,
+Source,
+and Policy.
+
+In addition roles, guides, folders, states and currencies.
+
+Refer to [components](./Core-Components).
+
+## Context
 
 The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ users.
 To obtain a document or recipient use the [IDocumentStorage](./IDocumentStorage) service.
@@ -49,8 +68,8 @@ Angular.
 [Forms](./Forms),
 [Reports](./Reports) or
 [Utilities](./Utilities).
-[Document views](./Document-Views) and
-[Cube](./CubeService)
+[Views](./Views) and
+[Cube](./Cube)
 
 Writing [guidelines](./Angular).
 
@@ -58,21 +77,21 @@ Support [packages](./Angular-Packages).
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Core.Okta), Azure Active Directory (AAD), [OAuth0](), [G-Suite](https://www.nuget.org/packages/BizDoc.Core.G-Suite), Monday.com or credentials.
+[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), Azure Active Directory (AAD), [OAuth0](), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or credentials.
 
 ## Social Hosting
 
-[Monday](https://www.npmjs.com/package/@bizdoc/monday), [Teams](https://www.npmjs.com/package/@bizdoc/teams) and [Slack](https://www.nuget.org/packages/BizDoc.Core.Slack).
+[Monday](https://www.npmjs.com/package/@bizdoc/monday), [Teams](https://www.npmjs.com/package/@bizdoc/teams) and [Slack](https://www.nuget.org/packages/BizDoc.Social.Slack).
 
 ## Configuration
 
-[Configuration](./Configuration)
+[Configuration](./Configuration-Files)
 
 [Extensions](./Core-Extensions)
 
 ## Mobile App
 
-[Flutter](https://pub.dev/packages/bizdoc), [Xamarin](https://www.nuget.org/packages/BizDoc.Core.Xamarin/) or Kotlin.
+[Flutter](https://pub.dev/packages/bizdoc), [Xamarin](https://www.nuget.org/packages/BizDoc.Xamarin.Core/) or Kotlin.
 
 ## References
 
