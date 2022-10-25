@@ -15,7 +15,7 @@
 | ISmser | Send SMS | BizDoc.Core.Messaging
 | IOptions\<SystemOptions\> | Access configuration | BizDoc.Core.Configuration.Models
 | INotificationManager | Send notification to a user | BizDoc.Core.Messaging
-| IScheduledTasks | Enqueue delayed execution | BizDoc.Core.Tasks
+| ITransactionScope | Enqueue delayed execution | BizDoc.Core
 | [ICallbackService](./ICallbackService) | Push message to client form.
 
 > Note `IDocumentContext`, `IWorkflowInstance` and `IWorkflowContext` are only available within BizDoc context in managed objects.
