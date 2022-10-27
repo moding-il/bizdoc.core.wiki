@@ -41,8 +41,6 @@ public class Form {
 | UpdateEventAsync(id) |
 | GetCubeValueAsync(cube, indices, axes);
 | GetAxes(cube) | Consolidate axis
-| IsDirty | Read only
-| MarkAsDirty() |
 
 ### Query cube
 
