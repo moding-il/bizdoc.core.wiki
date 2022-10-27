@@ -10,7 +10,7 @@
 | [IDocumentStorage](./IDocumentStorage) | DbContext to BizDoc database | BizDoc.Core.Data
 | [IDocumentFactory](./IDocumentFactory) | Create, update and delete document | BizDoc.Core.Data
 | [IProfileManager](./IProfileManager) | Access user profile | BizDoc.Core.Identity
-| IIdentityManager | Retrieve user information | BizDoc.Core.Identity
+| IIdentityProvider | Retrieve user information | BizDoc.Core.Identity
 | IEmailer | Deliver @ | BizDoc.Core.Messaging
 | ISmser | Send SMS | BizDoc.Core.Messaging
 | IOptions\<SystemOptions\> | Access configuration | BizDoc.Core.Configuration.Models
