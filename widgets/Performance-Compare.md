@@ -10,7 +10,7 @@ Compare performance.
   "Options": {
     "Series": "department"
   }
-},
+}
 ```
 
 Options

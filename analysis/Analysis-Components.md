@@ -1,6 +1,6 @@
-## Sum
+## Summary
 
-[API](./Sum)
+[API](./Summary)
 
 ## Parallel
 

@@ -1,7 +1,6 @@
-Attribue is an *implict* mapping a known _data type_ to a document.
-For example, user department can be mapped to departments, driven from company system.
+An attribute is an *implicit* mapping a known _data type_.
 
-Attribute can be set a data type from admin Architecture tool.
+For example, user department can be mapped to departments, driven from company system.
 
 # Custom
 
@@ -16,3 +15,4 @@ public class Age: AttributeBase<byte?> {
 }
 ```
 
+Attributes can be managed from admin Architecture tool.

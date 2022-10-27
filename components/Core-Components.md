@@ -1,38 +1,58 @@
-BizDoc configures both *managed* and *unmanaged* server-side objects in bizdoc.json file.
+BizDoc configures both *managed* and *unmanaged* server-side components. 
 
-BizDoc manages to following objects:
+## Managed components
 
-* Form - Application details.
-* Cube - Analysis model of form's content.
-* View - Document perspective.
-* Widget - Dashboard tile.
-* Report - Retrieve and present data.
-* Tool - Administrative procedure.
-* FlowAction - Workflow user option.
-* FlowNode - Workflow node.
-* Listing - Source for universal search.
-* Control - designer
-* [Attribute](./Attributes.md) - Add to document
+BizDoc manages to following component types:
+
+* [Form](./Forms) - Application details.
+* [Cube](./Cube) - Analysis model of form's content.
+* [View](./Views) - Document perspective.
+* [Widget](./Widgets) - Dashboard tile.
+* [Report](./Reports) - Retrieve and present data.
+* [Tool](./Utilities) - Administrative procedure.
 * [Type](./Types) - Data source of list of values.
+* [Attribute](./Attributes) - Add to document
+* [FlowAction](./Actions) - Workflow user option.
+* [FlowNode](./Flow-Nodes) - Workflow node.
+* [Control](./Controls) - designer
+* Source - Source for universal search.
 * [Rule](./Rules) - Server-side expression.
-* Policy - General purpose settings instance.
+* [Policy](./Policies) - General purpose settings instance.
 
-In addition to the managed objects above, BizDoc facilitates server side objects which doesn't have a backend object, called unmanaged objects:
+### Custom component
+
+Developer can add new components or extend existing components.
+
+```csharp
+using BizDoc.Core.Components;
+public class MyRule: RuleBase<boolean> {
+    ...
+}
+```
+
+Components properties. 
+
+```csharp
+using BizDoc.Core.Components;
+using BizDoc.Core.Components.Annotations;
+[Rule(Title = "My Rule")]
+public class MyRule: RuleBase<boolean> {
+    ...
+}
+```
+
+## Unmanaged components
+
+In addition to the managed components, BizDoc facilitates server side objects which doesn't have a backend object, called unmanaged objects:
 
 * [Folders](./Folders) - Trays of documents and possible display columns.
 * States - Document statuses.
-* Roles - Positions in the organization.
+* [Roles](./Roles) - Positions in the organization.
 * [Guides](./Guides) - Step-by-step user guides.
 * Currencies - Exchange rate.
 
-BizDoc built-in objects can be found under the following namespaces:
+## Configure components
 
-* BizDoc.Workflow.Activities,
-* BizDoc.Workflow.Actions,
-* BizDoc.Configuration.Types,
-* BizDoc.Configuration.Rules,
-* BizDoc.Configuration.Views,
-* BizDoc.Configuration.Controls.
-* BizDoc.Configuration.Forms.
-* BizDoc.Configuration.Reports and
-* BizDoc.Configuration.Widgets.
+Components are registered in bizdoc.json file in first run. Learn more on how to manage [configuration files](./Core-Configuration).
+
+[designers](./Designers).

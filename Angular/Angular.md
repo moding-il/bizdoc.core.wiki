@@ -4,7 +4,7 @@
 
 | Name | Usage
 | --- | ---
-| AddressInput | Form field \<bizdoc-address>
+| [AddressInput](/Address-Input) | Form field \<bizdoc-address>
 | TypeSelect | Form field mam to _Type_
 | TypeAutocomplete | Form field map to _Type_ \<bizdoc-autocomplete type="parts"\>
 | TimeInput | Form field

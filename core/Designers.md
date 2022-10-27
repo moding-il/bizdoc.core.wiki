@@ -1,4 +1,4 @@
-BizDoc [managed components](./Components) can be have custom designers, making it manageable from the [architecture](./) utility.
+BizDoc [managed components](./Core-Components) can be have custom designers, making it manageable from the _architecture_ tool.
 
 Choose one of two ways:
 * Apply designer to specific component properties.
@@ -15,7 +15,7 @@ public class MyCustomers: TypeBase {
 
 ## Type Designer
 
-```c#
+```csharp
 [Designer(Template = "app-customers-designer")]
 public class MyCustomers: TypeBase {
   public short? StartingYear { get; set; }
@@ -36,8 +36,8 @@ export class CustomersDesignerComponent implements ElementDesignerComponent {
 }
 ```
 
-Inject `DesignerRef` to access the set of configuration.
- 
-Note the BizDoc selector has the name of the template defined in class.
+The _selector_ has the same name as the _template_ defined in class.
 
+Inject `DesignerRef` to access the configuration set.
+ 
 In app.module, add component to BizDocModule.

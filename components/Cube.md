@@ -239,14 +239,14 @@ Angular:
 ```ts
 @Injectable()
 export class MyService {
-    constructor(private _cube: CubeService) {}
+    constructor(private _cube: ICubeService) {}
 }
 ```
 
 ```c#
 public class MyClass {
-    private readonly CubeService _cubeService;
-    public MyClass(CubeService cubeService) {
+    private readonly ICubeService _cubeService;
+    public MyClass(ICubeService cubeService) {
         _cubeService = cubeService;
     }
     public Task<IDictionary> GetDepartments () => _cubeService.GetValuesAsync()
@@ -266,6 +266,7 @@ public class MyClass {
 | Entries | Cube Axes mapping for a document
 | Cube | Reflects document data from Entries table and data from 3rd party app
 | Indices | Indices for cube
+
 | Segments | Account segments code names (default implementation)
 | Combinations | Account segments combinations (default implementation)
 

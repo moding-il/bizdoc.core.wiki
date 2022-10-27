@@ -1,6 +1,6 @@
 Welcome to the BizDoc wiki!
 
-BizDoc framework allows.
+BizDoc developer framework .
 
 Server. DI [services](./Core-Services) C#.
 
@@ -8,7 +8,7 @@ Angular or Flutter.
 
 ## Components
 
-The foundation components BizDoc supports:
+The foundation components:
 
 Action,
 FlowNode,
@@ -26,7 +26,7 @@ In addition roles, guides, folders, states and currencies.
 
 Refer to [components](./Core-Components).
 
-## Context
+## Code flow
 
 The most basic unit of work is _document_, which represents a single request form. Each document may have one or more _recipient_ users.
 To obtain a document or recipient use the [IDocumentStorage](./IDocumentStorage) service.
@@ -34,12 +34,6 @@ To obtain a document or recipient use the [IDocumentStorage](./IDocumentStorage)
 Use [IDocumentFactory](./IDocumentFactory) to get a runtime context [IDocumentContext](./IDocumentContext) of a document, and [IWorkflowInstance](./IWorkflowInstance) to access its w/f functionalities. The workflow instance share context via the IWorkflowContext service.
 
 Extend functionality to workflow by implementing FlowNode and FlowAction.
-
-### Positions
-
-Workflows commonly relay on _positions_ assigned to _roles_.
-Positions may apply to a group of values, or pattern.
-Add roles as w/f nodes.
 
 ### Escalation
 
@@ -60,20 +54,22 @@ Scope.
 
 Dashboard. Extend.
 
-Web app [views](./Cube/#Views).
-
 ## Web app
 
 Angular.
+
 [Forms](./Forms),
 [Reports](./Reports) or
-[Utilities](./Utilities).
-[Views](./Views) and
-[Cube](./Cube)
-
-Writing [guidelines](./Angular).
+[Tools](./Utilities).
+[Views](./Views).
 
 Support [packages](./Angular-Packages).
+
+## Mobile App
+
+[Flutter](https://pub.dev/packages/bizdoc), [Xamarin](https://www.nuget.org/packages/BizDoc.Xamarin.Core/).
+
+Kotlin.
 
 ## Authentication & Authorization
 
@@ -85,13 +81,7 @@ Support [packages](./Angular-Packages).
 
 ## Configuration
 
-[Configuration](./Configuration-Files)
-
-[Extensions](./Core-Extensions)
-
-## Mobile App
-
-[Flutter](https://pub.dev/packages/bizdoc), [Xamarin](https://www.nuget.org/packages/BizDoc.Xamarin.Core/) or Kotlin.
+[Configuration](./Core-Configuration)
 
 ## References
 

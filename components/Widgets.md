@@ -1,4 +1,4 @@
-A _widget_s_ has a server object that inherits from WidgetBase.
+A _widget_ has a server object that inherits from WidgetBase.
 
 ```csharp
 [Template("app-my-widget")]
