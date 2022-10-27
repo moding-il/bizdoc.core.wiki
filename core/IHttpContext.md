@@ -9,7 +9,6 @@ Methods
 | LatLng? Location | Geo location
 | long? Ip | IP address
 | ClaimsPrincipal User | Authentication principal
-| Impersonate()
 
 ## System
 
