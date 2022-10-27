@@ -1,6 +1,6 @@
 | Name |Usage | Namespace
 | --- | --- | ---
-| [IHttpContext](./IHttpContext) | Current user identity and geo position | BizDoc.Core.Http
+| [IHttpContext](./IHttpContext) | Current user identity and geo position | BizDoc.Core
 | [ICurrencyExchange](./ICurrencyExchange) | Currency exchange
 | [IDocumentContext](./IDocumentContext) | Currently handled document | BizDoc.Core.Data
 | [IWorkflowInstance](./IWorkflowInstance) | Start and resume document workflow | BizDoc.Core.Workflow
