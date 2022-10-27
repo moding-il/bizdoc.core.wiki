@@ -1,6 +1,6 @@
 BizDoc analysis _cube_.
 
-DI [CubeService](./CubeService).
+DI [ICubeService](./ICubeService).
 
 ## Scopes
 

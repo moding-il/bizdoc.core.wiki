@@ -15,14 +15,12 @@
 | Segments | Account segments code names (default implementation)
 | Combinations | Account segments combinations (default implementation)
 | Chats | Conversations (when applicable)
-| Devices | (Internal, registry of user devices)
-| Sequences | (Internal, unique form sequence)
 
 ## Programming
 
-To manipulate documents and document -related data such as recipients and attachments use [DocumentFactory](./DocumentFactory). To access cube use [CubeService](./CubeService).
+To manipulate documents and document -related data such as recipients and attachments use [IDocumentFactory](./IDocumentFactory). To access cube use [ICubeService](./ICubeService).
 
-The Entries and Cube can be reevaluated by triggering DocumentFactory.SynchronizeMappingAsync() from /recurringjobs.
+The Entries and Cube can be reevaluated by triggering IDocumentFactory.SynchronizeMappingAsync() from /recurringjobs.
 
 Access database context as DI service.
 

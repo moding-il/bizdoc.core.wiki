@@ -1,43 +1,6 @@
 BizDoc configures both *managed* and *unmanaged* server-side objects in bizdoc.json file.
 
-BizDoc manages to following objects:
-
-* Form - Application details.
-* Cube - Analysis model of form's content.
-* View - Document perspective.
-* Widget - Dashboard tile.
-* Report - Retrieve and present data.
-* Tool - Administrative procedure.
-* FlowAction - Workflow user option.
-* FlowNode - Workflow node.
-* Listing - Source for universal search.
-* Control - designer
-* Attribute - Add to document
-* [Type](./Configuration-Types) - Data source of list of values.
-* [Rule](./Configuration-Rules) - Server-side expression.
-* Policy - General purpose settings instance.
-
-In addition to the managed objects above, BizDoc facilitates server side objects which doesn't have a backend object, called unmanaged objects:
-
-* [Folders](./Configuration-Folders) - Trays of documents and possible display columns.
-* States - Document statuses.
-* Roles - Positions in the organization.
-* [Guides](./Configuration-Guides) - Step-by-step user guides.
-* Currencies - Exchange rate.
-
 Managed objects accepts .Net Core services using Dependency Injection (DI). BizDoc provides its own services to access its functionalities, as listed in the [services](./Core-Services).
-
-BizDoc built-in objects can be found under the following namespaces:
-
-* BizDoc.Workflow.Activities,
-* BizDoc.Workflow.Actions,
-* BizDoc.Configuration.Types,
-* BizDoc.Configuration.Rules,
-* BizDoc.Configuration.Views,
-* BizDoc.Configuration.Controls.
-* BizDoc.Configuration.Forms.
-* BizDoc.Configuration.Reports and
-* BizDoc.Configuration.Widgets.
 
 The configuration file is updated upon initial run by BizDoc, registering all managed objects found in any of project assemblies or referenced assemblies, by administrative utilities, or edited from test editor.
 
@@ -123,7 +86,7 @@ In additions to, privileges can be set a rule, which evaluates to a JavaScript e
 }
 ```
 
-Refer to [rules](./Configuration-Rules) on how to introduce new rule variables.
+Refer to [rules](./Rules) on how to introduce new rule variables.
 
 Managed components may override base privileges check.
 A _form_, for instance, may override CanCreate() method to test for permissions.
@@ -133,6 +96,6 @@ public class MyForm : FormBase<MyModel> {
   private readonly IHttpContext _httpContext;
   public MyForm(IHttpContext httpContext) => _httpContext = httpContext;
   ...
-  public override bool CanCreate => _httpContext.Identity.IsInRole("System");
+  public override bool CanCreate() => _httpContext.Identity.IsInRole("System");
 }
 ```

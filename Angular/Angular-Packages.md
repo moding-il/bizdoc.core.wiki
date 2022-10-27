@@ -28,6 +28,14 @@ Okta authentication.
 
 Monday.com application.
 
-## Dependencies
+### @bizdoc/teams
 
-BizDoc uses [Syncfusion]() components.
+Microsoft Teams application.
+
+### @bizdoc-apps/business-trip
+
+Travel and expense application.
+
+### @bizdoc-apps/invoice-scan
+
+Invoice application.

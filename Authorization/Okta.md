@@ -23,7 +23,7 @@ For server flow, use AddOktaRedirect:
 AddBizDoc(o=> {
     o.ApplicationUri = "https://app-domain";
   })
-  .AddOktaServer(o=> {
+  .AddOkta(o=> {
     o.ApiToken = "api-token";
     o.Domain = "domain-name";
     o.ClientId = "client-id";
@@ -31,7 +31,7 @@ AddBizDoc(o=> {
   });
   ...
 UseBizDoc().
-  .UseOktaServer();
+  .UseOkta();
 ```
 For client mode, use AddOkta:
 
@@ -40,8 +40,7 @@ AddBizDoc(...)
   .AddOkta(o=> {
     o.ApiToken = "api-token";
     o.Domain = "domain-name";
-  }).
-    UseIdentityProvider();
+  }, configure => configure.UseIdentityProvider());
 ```
 
 > The UseIdentityProvider() method registers an identity provider which retrieve user information from Okta. To use a different provider, while still authenticating via Okta, see [Implementing Identity Provider](https://github.com/moding-il/bizdoc.core/issues/12).

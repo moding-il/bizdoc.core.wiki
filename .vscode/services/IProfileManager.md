@@ -30,7 +30,6 @@ public class MyClass {
         var profile = _profileManager.Get<MySettings>(userId);
         profile.MyProperty = true;
         _profileManager.Set(profile, userId);
-        Console.Write(settings.IsAvailable);
     }
 }
 ```
