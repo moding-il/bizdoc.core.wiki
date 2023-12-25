@@ -17,7 +17,7 @@ public class Form {
 
 | Name | Usage
 | -- | --
-| Document | Document 
+| Document | Document
 | Recipient? | Recipient if applicable
 | Form | Configuration
 | [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() | W/F instance

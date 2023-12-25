@@ -1,6 +1,7 @@
 BizDoc [managed components](./Core-Components) can be have custom designers, making it manageable from the _architecture_ tool.
 
 Choose one of two ways:
+
 * Apply designer to specific component properties.
 * Apply designer to the component type.
 
@@ -22,6 +23,7 @@ public class MyCustomers: TypeBase {
   public short? EndingYear { get; set; }
 }
 ```
+
 In angular:
 
 ```ts
@@ -39,5 +41,5 @@ export class CustomersDesignerComponent implements ElementDesignerComponent {
 The _selector_ has the same name as the _template_ defined in class.
 
 Inject `DesignerRef` to access the configuration set.
- 
+
 In app.module, add component to BizDocModule.

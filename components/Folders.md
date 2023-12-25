@@ -35,6 +35,7 @@ bizdoc.json.
   "ResourceType": "BizDoc.Core.Resources.Strings"
 },
 ```
+
 Properties
 
 | Name | Usage

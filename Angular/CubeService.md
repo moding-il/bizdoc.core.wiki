@@ -10,6 +10,7 @@ export class MyComponent {
   }
 }
 ```
+
 ### `series()`
 
 Arguments
@@ -25,12 +26,12 @@ Options
 | Name | Usage
 | -- | --
 | series
-| indices | 
+| indices |
 | filters
 | scope | 'Patterns', 'Positions' or null.
 
 Returns
-List of series. Each serie has list of points. If indices were provided in options, the `index` property of the series is set to the name of the index.
+List of series. Each series has list of points. If indices were provided in options, the `index` property of the series is set to the name of the index.
 
 > xAxis and series accepts an axis name or array of axes names. If an array is provided, BizDoc cains results.
 

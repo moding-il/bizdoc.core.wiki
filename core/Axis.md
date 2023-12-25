@@ -10,6 +10,7 @@ Methods
 | Unwrap(params chars[])
 | Equals(Axis)
 | Combine(params Axis[]) | Static
+| Parse(expression) | Static
 | FromValue(value) | Static
 | FromRange(start, end) | Static
 | FromArray(params value[]) | Static

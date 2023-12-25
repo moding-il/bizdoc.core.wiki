@@ -32,11 +32,13 @@ Rules will show in bizdoc.json configuration file.
 {
   "Forms":[{
   "Rules": [
-    "Name": "myField",
-    "Roles": [
-      "role1"
-    ]
-  }],
+    {
+      "Name": "myField",
+      "Roles": [
+        "role1"
+      ]
+    }
+  ],
   "Name": "myForm"
 }]
 }

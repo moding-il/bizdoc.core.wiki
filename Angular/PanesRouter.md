@@ -83,12 +83,12 @@ Policy can be a combination of:
 | Name | Usage
 | -- | --
 | Pane | Append pane
-| Clear | Clear opend panes
-| Defer | Add 
+| Clear | Clear opened panes
+| Defer | Add
 | Tab | Add as tab
 | Expandable | Tab can be expanded to a pane
 | Pinnable
-| Dismissable | Enable tab close 
+| Dismissable | Enable tab close
 | Dialog | Tab
 | Stretch | Balance panes and tabs resize
 

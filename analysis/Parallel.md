@@ -12,6 +12,7 @@ Show mini charts side-by-side.
     (explore)='explore($event)'>
 </bizdoc-cube-parallel>
 ```
+
 ```ts
 @Component()
 export class AppComponent {

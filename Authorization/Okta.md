@@ -1,7 +1,7 @@
 BizDoc supports Okta for both authentication and authorization, in one of two configurations: server flow or client flow.
 
 Server flow redirects unauthorized users to Okta sign-in page on Okta domain, and handles the redirect.
-Client flow prompts unauthorized users for credentials in an hosted widget, and negotiate with Okta on the background. 
+Client flow prompts unauthorized users for credentials in an hosted widget, and negotiate with Okta on the background.
 
 1) For both modes, install BizDoc Nuget package:
 
@@ -33,6 +33,7 @@ AddBizDoc(o=> {
 UseBizDoc().
   .UseOkta();
 ```
+
 For client mode, use AddOkta:
 
 ```c#
@@ -50,6 +51,7 @@ AddBizDoc(...)
 ```bash
 npm i @bizdoc/okta
 ```
+
 Add Okta configuration in Angular app.module:
 
 ```typescript
@@ -73,7 +75,7 @@ Include in | Any scope
 
 #### System
 
-Add an attribute to either application profile or all profiles and set its type to boolean. 
+Add an attribute to either application profile or all profiles and set its type to boolean.
 Add a claim in API server that map to the profile attribute you created.
 
 | Property | Value

@@ -4,7 +4,7 @@
 | -- | -- |
 | Documents | Document header and data model
 | Recipients | Document's recipients
-| Events | Document's Events 
+| Events | Document's Events
 | Locations | Document's geo data
 | Attachments | Document's attachments (Using BizDocService.UseDatabaseFileStore)
 | Comments | Comments of documents

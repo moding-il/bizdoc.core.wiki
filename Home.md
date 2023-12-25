@@ -20,6 +20,7 @@ Widget,
 Report,
 Utility,
 Source,
+Control,
 and Policy.
 
 In addition roles, guides, folders, states and currencies.

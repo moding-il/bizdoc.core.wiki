@@ -21,6 +21,8 @@ Model attributes.
 | Column | Sql type | System.ComponentModel.DataAnnotations.Schema
 | VersionIgnore | | BizDoc.Core.ComponentModel.Annotations
 | Switch | Use slide toggle on boolean | BizDoc.Core.ComponentModel.Annotations
+| Chips | Use with string array | BizDoc.Core.ComponentModel.Annotations
+| ControlType | Provide control type for field | BizDoc.Core.ComponentModel.Annotations
 | Address | Populate addresses from Google maps. Set googleMaps on BizDocModule.forRoot() | BizDoc.Core.ComponentModel.Annotations
 | DocumentId | Set document Id as database table key | BizDoc.Core.ComponentModel.Annotations
 | Line | Collection numerator for database | BizDoc.Core.ComponentModel.Annotations

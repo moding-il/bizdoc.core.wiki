@@ -2,7 +2,7 @@ Methods
 
 | Name | Usage
 | -- | --
-| string UserId | 
+| string UserId |
 | string ById | On behalf of
 | string LoggedId | Actual
 | string ConnectionId | Device connection id

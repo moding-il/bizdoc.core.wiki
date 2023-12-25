@@ -24,6 +24,6 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | UseOracle | Oracle storage | BizDoc.Core.Oracle
 | UseDatabaseFileStore | Save attachments in database.
 | UseFileSystemFileStore | Save attachments as OS files.
-| UseDatabseProfileManager | see [IProfileManager](./IProfileManager.md)
+| UseDatabaseProfileManager | see [IProfileManager](./IProfileManager.md)
 | UseFileSystemProfileManager | default
-| AddDbContext
+| AddDbContext&lt;T&gt;

@@ -18,6 +18,7 @@ Methods
 | WorkflowInfo GetInfoAsync() |
 | Notify(Recipient recipient) |
 | Context | Access [IWorkflowContext](#IWorkflowContext)
+
 ## Workflow Info
 
 Properties
