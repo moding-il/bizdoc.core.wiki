@@ -30,8 +30,10 @@ public class Form {
 | T GetOriginalModel\<TModel>() |
 | GetExtraDataAsync\<TExtra>() |
 | GetExtraDataAsync() |
+| GetModelKeys(dataType) | Return all keys form model per datatype
 | ChangeStateAsync(state) |
 | ChangeStateAsync(state, nodeId) |
+| HasPermission(rule) |
 | UploadAsync(IEnumerable\<IFormFile>) |
 | UploadAsync(IEnumerable\<IFormFile>, AttachmentMode) |
 | DownloadAsync(name, time) |
@@ -41,6 +43,8 @@ public class Form {
 | UpdateEventAsync(id) |
 | GetCubeValueAsync(cube, indices, axes);
 | GetAxes(cube) | Consolidate axis
+| UpdateAsync() | Persist changes
+| DeleteAsync() | Delete draft
 
 ### Query cube
 

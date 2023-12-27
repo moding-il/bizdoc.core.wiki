@@ -1,4 +1,4 @@
-Represent a value or combination of values.
+Structure of a value or combination of values of either a single value, range of values, array of values or a pattern.
 
 Methods
 
@@ -13,6 +13,7 @@ Methods
 | Parse(expression) | Static
 | FromValue(value) | Static
 | FromRange(start, end) | Static
+| FromRange() | Static
 | FromArray(params value[]) | Static
 | GetEnumerator() | IEnumerable of AxisEntry
 | IsInclusive

@@ -7,10 +7,8 @@ Methods
 | CreateAsync\<TModel>(TModel) |
 | \<IDocumentContext> CreateAsync\<TModel>(TModel, IEnumerable\<IFormFile>) |
 | \<IDocumentContext> CreateAsync\<TModel>(TModel, parent) |
-| UpdateAsync(IDocumentContext) |
 | \<IDocumentContext> CopyAsync(Document) |
 | \<IDocumentContext> CopyAsync(Document, int) |
-| DeleteAsync(IDocumentContext) |
 | SynchronizeMappingAsync() | Recreate Entries and Cube tables, see [database](./Core-Database)
 
 [IDocumentContext](./IDocumentContext)

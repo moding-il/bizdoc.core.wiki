@@ -84,7 +84,6 @@ Map Monday app features to BizDoc urls.
 * Item must have a _bizdoc_id_ column that holds the document id.
 * Items created by `MondayService` are set with BizDoc id.
 
-
 ## MondayService
 
 Utilize `MondayService` service to create an Item in Monday.

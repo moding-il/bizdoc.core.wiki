@@ -2,7 +2,7 @@ Welcome to the BizDoc wiki!
 
 BizDoc developer framework .
 
-Server. DI [services](./Core-Services) C#.
+Server DI [services](./Core-Services) C#.
 
 Angular or Flutter.
 
@@ -74,7 +74,7 @@ Kotlin.
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), Azure Active Directory (AAD), [OAuth0](), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or credentials.
+[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), [Azure Active Directory (AAD)](https://www.nuget.org/packages/BizDoc.Authentication.Azure), [Auth0](https://www.nuget.org/packages/BizDoc.Authentication.Auth0), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or [credentials](https://www.nuget.org/packages/BizDoc.Authentication.FormIdentity).
 
 ## Social Hosting
 

@@ -30,7 +30,7 @@ public class MyRule: RuleBase<boolean> {
 }
 ```
 
-Components properties. 
+Components properties.
 
 ```csharp
 using BizDoc.Core.Components;
