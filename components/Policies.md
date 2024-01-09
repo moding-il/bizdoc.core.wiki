@@ -10,6 +10,16 @@ public class MyPolicy : PolicyBase {
 
 Programmer can use property annotations to control layout like the example above.
 
+To access the settings programmatically, inject _ComponentInitializer_.
+
+```c#
+public class MyClass {
+  public MyClass(ComponentInitializer initializer) {
+    var policy = initializer.GetInstance<MyPolicy>();
+  }
+}
+```
+
 Alternatively, programmer may provide a custom Angular layout using the class Designer attribute.
 
 ```typescript
@@ -23,13 +33,3 @@ export class MyTemplateComponent implements PolicyComponent {
 }
 ```
 
-To access the settings programmatically, inject the _SystemOptions_.
-
-```c#
-public class MyClass {
-  public MyClass(IOptions<SystemOptions> options) {
-    _options = options.Value;
-    var policy = _options.GetPolicy<MyPolicy>();
-  }
-}
-```
