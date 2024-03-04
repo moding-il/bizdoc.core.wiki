@@ -74,11 +74,15 @@ Kotlin.
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), [Azure Active Directory (AAD)](https://www.nuget.org/packages/BizDoc.Authentication.Azure), [Auth0](https://www.nuget.org/packages/BizDoc.Authentication.Auth0), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or [credentials](https://www.nuget.org/packages/BizDoc.Authentication.FormIdentity).
+[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), [Microsoft Entra (Azure Active Directory)](https://www.nuget.org/packages/BizDoc.Authentication.Azure), [Auth0](https://www.nuget.org/packages/BizDoc.Authentication.Auth0), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or [credentials](https://www.nuget.org/packages/BizDoc.Authentication.FormIdentity).
 
 ## Social Hosting
 
 [Monday](https://www.npmjs.com/package/@bizdoc/monday), [Teams](https://www.npmjs.com/package/@bizdoc/teams) and [Slack](https://www.nuget.org/packages/BizDoc.Social.Slack).
+
+## ERP
+
+[Hi Bob](https://www.nuget.org/packages/BizDoc.Infrastructure.HiBob), [SAP](https://www.nuget.org/packages/BizDoc.Infrastructure.SAP), [Mfg](https://www.nuget.org/packages/BizDoc.Infrastructure.Mfg) and [Priority](https://www.nuget.org/packages/BizDoc.Infrastructure.Priority).
 
 ## Configuration
 
