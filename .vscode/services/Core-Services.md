@@ -18,6 +18,5 @@
 | ITransactionScope | Enqueue delayed execution | BizDoc.Core
 | [ICurrencyExchange](./ICurrencyExchange) | Currency exchange
 | [ICallbackService](./ICallbackService) | Push message to client form.
-| ITransactionScope | Persists delayed tasks | BizDoc.Core
 
 > Note `IDocumentContext`, `IWorkflowInstance` and `IWorkflowContext` are only available within BizDoc context in managed objects.
