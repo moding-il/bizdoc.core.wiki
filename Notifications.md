@@ -1,0 +1,1 @@
+Send a notification to user using INotificationDispatcher.
