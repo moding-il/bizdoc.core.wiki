@@ -5,10 +5,10 @@ BizDoc configures both *managed* and *unmanaged* server-side components.
 BizDoc manages to following component types:
 
 * [Form](./Forms) - Application details.
-* [Analysis](./Cube) - Analysis model of form's content.
-* [Insight](./Views) - Document insight.
+* [Insight](./Insights) - Document insight.
 * [Widget](./Widgets) - Dashboard tile.
 * [Report](./Reports) - Retrieve and present data.
+* [Analysis](./Analysis) - Analysis model of form's content.
 * [Notification](./Notifications) - Send to user.
 * [Utility](./Utilities) - Administrative procedure.
 * [FlowAction](./Actions) - Workflow user option.

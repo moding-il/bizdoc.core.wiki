@@ -4,7 +4,7 @@
   "Views": [
     {
       "Template": "bizdoc-cube-matrix",
-      "Type": "BizDoc.Configuration.Views.CubeMatrix",
+      "Type": "BizDoc.Configuration.Insights.CubeMatrix",
       "Name": "cubeTable",
       "Title": "CubeTable",
       "ResourceType": "BizDoc.Core.Resources.Strings",
@@ -37,7 +37,7 @@ View configuration:
 ```json
     {
       "Template": "bizdoc-parallel-view",
-      "Type": "BizDoc.Configuration.Views.CubeParallel",
+      "Type": "BizDoc.Configuration.Insights.CubeParallel",
       "Name": "cube-parallel",
       "Title": "CubeParallel",
       "Options": {
@@ -59,7 +59,7 @@ View configuration:
 ```json
     {
       "Template": "bizdoc-cube-sum",
-      "Type": "BizDoc.Configuration.Views.CubeSummary",
+      "Type": "BizDoc.Configuration.Insights.CubeSummary",
       "Name": "cubeSummary",
       "Title": "Summary",
       "ResourceType": "BizDoc.Core.Resources.Strings",
@@ -80,7 +80,7 @@ Analytics chart based on common document axes.
 ```json
     {
       "Template": "bizdoc-chart-view",
-      "Type": "BizDoc.Configuration.Views.CubeChart",
+      "Type": "BizDoc.Configuration.Insights.CubeChart",
       "Name": "cubeChart",
       "Title": "CubeChart",
       "Options": {
@@ -116,7 +116,7 @@ View configuration:
 ```json
     {
       "Template": "bizdoc-pivot-view",
-      "Type": "BizDoc.Configuration.Views.CubePivot",
+      "Type": "BizDoc.Configuration.Insights.CubePivot",
       "Name": "cube-pivot",
       "Title": "CubePivot",
       "Options": {
@@ -130,23 +130,23 @@ View configuration:
     }
 ```
 
-## Develop a view
+## Develop an insight
 
 Backing server-side.
 
 ```cs
-[View(Template = "app-my-view", Title = "My View")]
-public class MyView : ViewBase {
+[Insight(Template = "app-my-view", Title = "My View")]
+public class MyView : InsightBase {
 }
 ```
 
 Angular
 
 ```ts
-import { DocumentViewComponent, DocumentModel } from '@bizdoc/core';
+import { InsightComponent, DocumentModel } from '@bizdoc/core';
 @Component({ ... })
 @BizDoc({ name: 'app-my-view' })
-export class AppComponent implements DocumentViewComponent {
+export class AppComponent implements InsightComponent {
   onBind(model: DocumentModel<any>) {
      ...
   }

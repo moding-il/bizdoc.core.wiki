@@ -171,7 +171,7 @@ public class PO {
 Override the ExploreType() method in _cube_ object and return the model type if request matches the axes.
 
 ```csharp
-public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
+public class MyCube : AnalysisBase, AnalysisBase.IBrowsable<PO> {
   private const byte BalanceAxisPosition = 4;
   public override ExploreType(params string[] axes) {
       if (axes.ElementAt(BalanceAxisPosition).
@@ -182,10 +182,10 @@ public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
 }
 ```
 
-Then, implement the CubeBase.IBrowsable&lt;T&gt; QueryAsync() on the _cube_ object to populate the 3rd party data.
+Then, implement the AnalysisBase.IBrowsable&lt;T&gt; QueryAsync() on the _cube_ object to populate the 3rd party data.
 
 ```csharp
-public class MyCube : CubeBase, CubeBase.IBrowsable<PO> {
+public class MyCube : AnalysisBase, AnalysisBase.IBrowsable<PO> {
   public override async Task<IEnumerable<PO>> QueryAsync(params Axis[][] axes) {
     ...
   }
