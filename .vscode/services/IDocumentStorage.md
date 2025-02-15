@@ -18,7 +18,7 @@
 
 ## Programming
 
-To manipulate documents and document -related data such as recipients and attachments use [IDocumentFactory](./IDocumentFactory). To access cube use [ICubeService](./ICubeService).
+To manipulate documents and document -related data such as recipients and attachments use [IDocumentFactory](./IDocumentFactory). To access cube use [IAnalysisService](./IAnalysisService).
 
 The Entries and Cube can be reevaluated by triggering IDocumentFactory.SynchronizeMappingAsync() from /recurringjobs.
 

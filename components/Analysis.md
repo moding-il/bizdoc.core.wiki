@@ -1,6 +1,6 @@
 BizDoc analysis _cube_.
 
-DI [ICubeService](./ICubeService).
+DI [IAnalysisService](./IAnalysisService).
 
 ## Scopes
 
@@ -193,7 +193,7 @@ public class MyCube : AnalysisBase, AnalysisBase.IBrowsable<PO> {
 ```
 
 The QueryAsync implementation should be able to handle different Axis kinds, including range, arrays and patterns.
-Use the [CubeService.FormatAxesPhrase()](./CubeService#Format-Axis) method of to build an SQL phrase that supports these patterns.
+Use the [FormatAxesPhrase()](./AnalysisService#Format-Axis) method of to build an SQL phrase that supports these patterns.
 
 ## Patterns
 
@@ -226,7 +226,7 @@ In addition to roles, a pattern can be set a programmatic _rule_ expression. See
 
 The built-in CubePatternUsage report uses patterns to selectively show data relevant to the user.
 
-You can test if the user has privileges to a certain set of axes using the Authorize() method of the `CubeService` service.
+You can test if the user has privileges to a certain set of axes using the Authorize() method of the `AnalysisService` service.
 
 By default, the cube CanView() method uses patterns to restrict access to cube data.
 
@@ -239,17 +239,15 @@ Angular:
 ```ts
 @Injectable()
 export class MyService {
-    constructor(private _cube: ICubeService) {}
+  private readonly _service = inject(AnalysisService);
 }
 ```
 
+Server:
+
 ```c#
-public class MyClass {
-    private readonly ICubeService _cubeService;
-    public MyClass(ICubeService cubeService) {
-        _cubeService = cubeService;
-    }
-    public Task<IDictionary> GetDepartments () => _cubeService.GetValuesAsync()
+public class MyClass(IAnalysisService analysisService) {
+    public Task<IDictionary> GetDepartments () => analysisService.GetValuesAsync()
 }
 ```
 

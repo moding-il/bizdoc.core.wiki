@@ -46,7 +46,7 @@ Inject.
 | SessionService | Logged user info and available configuration
 | [PanesRouter](./PanesRouter) | Navigate, open tab using OpenPolicy.Tab
 | Popup | Open a popup. Inject POPUP_DATA.
-| [CubeService](./CubeService) | Querying backend server cube.
+| [AnalysisService](./AnalysisService) | Querying backend server cube.
 | DataSourceService | Retrieve managed _Type_ values
 | AccountService |  Get users info
 | MailboxService | Mail related operations

@@ -22,7 +22,7 @@ Methods
 The example below query the cube for the first three quarters of current year usage by months.
 
 ```c#
-var figures = await _cubeService.UsageAsync("cube-name", "month", DateTime.Now.Year, Axis.FromRange(1, 3));
+var figures = await _analysisService.UsageAsync("cube-name", "month", DateTime.Now.Year, Axis.FromRange(1, 3));
 foreach (var entry in figures) {
     Console.WriteLine($"Month: {entry.Key}, Usage: {entry.Value}");
 }
@@ -31,13 +31,13 @@ foreach (var entry in figures) {
 ## Explore SQL database
 
 ```c#
-public partial class TxCube : CubeBase, CubeBase.IBrowsable<PO>
+public partial class TxAnalysis : AnalysisBase, AnalysisBase.IBrowsable<PO>
 {
     Task<IEnumerable<PO>> IBrowsable<PO>.QueryAsync(params Axis[][] axes)
     {
         var sql = new StringBuilder("SELECT * FROM PO WHERE ");
         var sqlArgs = new List<string>();
-        CubeService.FormatAxes(new[]{
+        FormatAxes(new[]{
             "EXTRACT(YEAR FROM Due)",
             "TO_CHAR(Due, 'Q')" ,
             "EXTRACT(MONTH FROM Due)",

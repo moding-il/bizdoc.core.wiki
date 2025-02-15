@@ -1,8 +1,8 @@
 ```ts
-import { CubeService } from '@bizdoc\core';
+import { AnalysisService } from '@bizdoc\core';
 @Component()
 export class MyComponent {
-  constructor(private _cube: CubeService) { }
+  constructor(private _cube: AnalysisService) { }
   query() {
     this._cube.series('my-cube', 'year').subscribe(series => {
     
