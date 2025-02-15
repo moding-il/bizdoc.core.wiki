@@ -16,12 +16,13 @@ Configure one or more BizDoc extensions in startup.cs to feature your app.
 | UseGmailFeedback | | BizDoc.Core.G-Suite
 | AddDbContext | Complementary EF context. See [Database](./Core-Database)
 | AddSwagger | Swagger | BizDoc.Core.Swagger
-| AddSlack | Slack push | BizDoc.Core.Slack
-| AddTeams | Microsoft teams push | BizDoc.Core.Teams
+| AddSlack | Slack push | BizDoc.Social.Slack
+| AddTeams | Microsoft teams push | BizDoc.Social.Teams
 | AddExchangeRate | Currency exchange rate from [data.fixer.io](http://data.fixer.io)
 | AddSurvey | see [Nuget](https://www.nuget.org/packages/BizDoc.Survey)
 | UseSqlServer | Microsoft Sql Server storage
-| UseOracle | Oracle storage | BizDoc.Core.Oracle
+| UseOracle | Oracle storage | BizDoc.Storage.Oracle
+| UsePostgres | Postgres storage | BizDoc.Storage.Postgres
 | UseDatabaseFileStore | Save attachments in database.
 | UseFileSystemFileStore | Save attachments as OS files.
 | UseDatabaseProfileManager | see [IProfileManager](./IProfileManager.md)

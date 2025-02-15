@@ -3,7 +3,7 @@ Send a notification to user.
 Backing server-side.
 
 ```cs
-[Insight(Template = "app-my-message", Title = "My Message")]
+[Notification(Template = "app-my-message", Title = "My Message")]
 public class MyMessage : NotificationBase<MyMessageModel> {
 }
 
