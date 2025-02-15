@@ -5,23 +5,24 @@ BizDoc configures both *managed* and *unmanaged* server-side components.
 BizDoc manages to following component types:
 
 * [Form](./Forms) - Application details.
-* [Cube](./Cube) - Analysis model of form's content.
-* [View](./Views) - Document perspective.
+* [Analysis](./Cube) - Analysis model of form's content.
+* [Insight](./Views) - Document insight.
 * [Widget](./Widgets) - Dashboard tile.
 * [Report](./Reports) - Retrieve and present data.
-* [Tool](./Utilities) - Administrative procedure.
-* [Type](./Types) - Data source of list of values.
-* [Attribute](./Attributes) - Add to document
+* [Notification](./Notifications) - Send to user.
+* [Utility](./Utilities) - Administrative procedure.
 * [FlowAction](./Actions) - Workflow user option.
 * [FlowNode](./Flow-Nodes) - Workflow node.
-* [Control](./Controls) - designer
 * Source - Source for universal search.
+* [Type](./Types) - Data source of list of values.
+* [Attribute](./Attributes) - Add to document
+* [Control](./Controls) - designer
 * [Rule](./Rules) - Server-side expression.
 * [Policy](./Policies) - General purpose settings instance.
 
-### Custom component
+### Components
 
-Developer can add new components or extend existing components.
+Developer can add new components or extend existing ones.
 
 ```csharp
 using BizDoc.Core.Components;
