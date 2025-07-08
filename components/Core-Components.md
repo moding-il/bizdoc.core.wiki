@@ -13,9 +13,9 @@ BizDoc manages to following component types:
 * [Utility](./Utilities) - Administrative procedure.
 * [FlowAction](./Actions) - Workflow user option.
 * [FlowNode](./Flow-Nodes) - Workflow node.
-* Source - Source for universal search.
+* [Source](./Source) - Source for universal search.
 * [Type](./Types) - Data source of list of values.
-* [Attribute](./Attributes) - Add to document
+* [DocumentAttribute](./Attributes) - Attribute document
 * [Control](./Controls) - designer
 * [Rule](./Rules) - Server-side expression.
 * [Policy](./Policies) - General purpose settings instance.

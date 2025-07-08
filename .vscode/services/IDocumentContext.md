@@ -19,6 +19,7 @@ public class Form {
 | -- | --
 | Document | Document
 | Recipient? | Recipient if applicable
+| Tags | Recipient tags
 | Form | Configuration
 | [IWorkflowInstance](./IWorkflowInstance) GetWorkflow() | W/F instance
 | Time | Scope execution time

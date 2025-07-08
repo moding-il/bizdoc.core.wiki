@@ -8,7 +8,7 @@ Angular or Flutter.
 
 ## Components
 
-The foundation components:
+The foundation components include:
 
 Action,
 FlowNode,
@@ -24,7 +24,7 @@ Source,
 Control,
 and Policy.
 
-In addition roles, guides, folders, states and currencies.
+In addition to the above, BizDoc manage roles,tags, guides, folders, states and currencies.
 
 Refer to [components](./Core-Components).
 
@@ -62,7 +62,7 @@ Angular.
 
 [Forms](./Forms),
 [Reports](./Reports) or
-[Tools](./Utilities).
+[Utilities](./Utilities).
 [Views](./Views).
 
 Support [packages](./Angular-Packages).
@@ -75,7 +75,8 @@ Kotlin.
 
 ## Authentication & Authorization
 
-[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta), [Microsoft Entra (Azure Active Directory)](https://www.nuget.org/packages/BizDoc.Authentication.Azure), [Auth0](https://www.nuget.org/packages/BizDoc.Authentication.Auth0), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or [credentials](https://www.nuget.org/packages/BizDoc.Authentication.FormIdentity).
+[Okta](https://www.nuget.org/packages/BizDoc.Authentication.Okta),
+[PingOne](https://www.nuget.org/packages/BizDoc.Authentication.PingOne), [Microsoft Entra (Azure Active Directory)](https://www.nuget.org/packages/BizDoc.Authentication.Azure), [Auth0](https://www.nuget.org/packages/BizDoc.Authentication.Auth0), [G-Suite](https://www.nuget.org/packages/BizDoc.Authentication.G-Suite), Monday.com or [credentials](https://www.nuget.org/packages/BizDoc.Authentication.FormIdentity).
 
 ## Social Hosting
 
